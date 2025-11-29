@@ -2,4 +2,9 @@
 
 
 
-test commit tst
+## Step 0 
+Navigate to the project root directory
+
+## Step 1 - Setup requirements
+pip install -r requirements.txt
+

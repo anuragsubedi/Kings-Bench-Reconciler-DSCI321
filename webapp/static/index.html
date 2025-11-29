@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King's Bench Reconciliation Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>KB 27/799 Reconciliation Explorer</h1>
+        <div class="nav-links">
+            <button class="nav-btn active" onclick="showPage('explorer')">Case Explorer</button>
+            <button class="nav-btn" onclick="showPage('stats')">Image Statistics</button>
+        </div>
+    </div>
+
+    <div id="explorer-page" class="page active">
+        <div class="split-container">
+            <!-- Left Section: Human GT -->
+            <div class="panel" id="human-panel">
+                <div class="panel-header">
+                    <h2>Human Ground Truth</h2>
+                    <div class="controls">
+                        <span id="human-count">Loading...</span>
+                        <input type="text" id="human-image-filter" placeholder="Img #" style="width: 60px;" onkeyup="filterData('human')">
+                        <input type="text" id="human-filter-input" placeholder="Filter by ID, Text, etc..." onkeyup="filterData('human')">
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="human-table">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Case ID</th>
+                                <th>Content (Plaintiffs / Defendants / Places)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="human-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Right Section: AI HTR -->
+            <div class="panel" id="ai-panel">
+                <div class="panel-header">
+                    <h2>AI HTR Output</h2>
+                    <div class="controls">
+                        <span id="ai-count">Loading...</span>
+                        <input type="text" id="ai-image-filter" placeholder="Img #" style="width: 60px;" onkeyup="filterData('ai')">
+                        <input type="text" id="ai-filter-input" placeholder="Filter by ID, Text, etc..." onkeyup="filterData('ai')">
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="ai-table">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Case ID</th>
+                                <th>Content (Plaintiffs / Defendants / Places)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ai-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="stats-page" class="page">
+        <div class="stats-container">
+            <h2>Case Counts by Image Number</h2>
+            <div class="table-container full-height">
+                <table id="stats-table">
+                    <thead>
+                        <tr>
+                            <th onclick="sortStats('image_num')">Image # ⬍</th>
+                            <th onclick="sortStats('human_count')">Human Cases ⬍</th>
+                            <th onclick="sortStats('ai_count')">AI Cases ⬍</th>
+                            <th onclick="sortStats('diff')">Difference ⬍</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stats-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
