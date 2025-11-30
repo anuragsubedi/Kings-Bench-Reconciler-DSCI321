@@ -1,0 +1,1550 @@
+[
+  {
+    "human_CaseId": 11,
+    "AI_CaseIds": [
+      1123,
+      389
+    ],
+    "merged_AI_CaseId": "MERGED_1123_389",
+    "match_scores": [
+      70.60283687943263,
+      74.0769230769231
+    ]
+  },
+  {
+    "human_CaseId": 16,
+    "AI_CaseIds": [
+      70,
+      240
+    ],
+    "merged_AI_CaseId": "MERGED_70_240",
+    "match_scores": [
+      76.53846153846155,
+      79.0
+    ]
+  },
+  {
+    "human_CaseId": 25,
+    "AI_CaseIds": [
+      1084,
+      226
+    ],
+    "merged_AI_CaseId": "MERGED_1084_226",
+    "match_scores": [
+      57.31404958677686,
+      68.52968036529681
+    ]
+  },
+  {
+    "human_CaseId": 27,
+    "AI_CaseIds": [
+      294,
+      1053
+    ],
+    "merged_AI_CaseId": "MERGED_294_1053",
+    "match_scores": [
+      76.59574468085107,
+      69.05263157894738
+    ]
+  },
+  {
+    "human_CaseId": 30,
+    "AI_CaseIds": [
+      71,
+      241
+    ],
+    "merged_AI_CaseId": "MERGED_71_241",
+    "match_scores": [
+      67.6027397260274,
+      73.85057471264368
+    ]
+  },
+  {
+    "human_CaseId": 34,
+    "AI_CaseIds": [
+      1066,
+      1134
+    ],
+    "merged_AI_CaseId": "MERGED_1066_1134",
+    "match_scores": [
+      81.19289340101523,
+      79.9624060150376
+    ]
+  },
+  {
+    "human_CaseId": 43,
+    "AI_CaseIds": [
+      624,
+      1162
+    ],
+    "merged_AI_CaseId": "MERGED_624_1162",
+    "match_scores": [
+      57.142857142857146,
+      67.14285714285715
+    ]
+  },
+  {
+    "human_CaseId": 60,
+    "AI_CaseIds": [
+      201,
+      501
+    ],
+    "merged_AI_CaseId": "MERGED_201_501",
+    "match_scores": [
+      73.63354037267081,
+      86.42857142857143
+    ]
+  },
+  {
+    "human_CaseId": 61,
+    "AI_CaseIds": [
+      646,
+      209
+    ],
+    "merged_AI_CaseId": "MERGED_646_209",
+    "match_scores": [
+      50.086956521739125,
+      56.1764705882353
+    ]
+  },
+  {
+    "human_CaseId": 62,
+    "AI_CaseIds": [
+      901,
+      160
+    ],
+    "merged_AI_CaseId": "MERGED_901_160",
+    "match_scores": [
+      76.36986301369862,
+      81.3594470046083
+    ]
+  },
+  {
+    "human_CaseId": 68,
+    "AI_CaseIds": [
+      900,
+      159
+    ],
+    "merged_AI_CaseId": "MERGED_900_159",
+    "match_scores": [
+      58.46153846153847,
+      80.0
+    ]
+  },
+  {
+    "human_CaseId": 74,
+    "AI_CaseIds": [
+      122,
+      691
+    ],
+    "merged_AI_CaseId": "MERGED_122_691",
+    "match_scores": [
+      68.90681003584228,
+      91.4983164983165
+    ]
+  },
+  {
+    "human_CaseId": 76,
+    "AI_CaseIds": [
+      737,
+      937
+    ],
+    "merged_AI_CaseId": "MERGED_737_937",
+    "match_scores": [
+      86.44186046511628,
+      88.39449541284404
+    ]
+  },
+  {
+    "human_CaseId": 89,
+    "AI_CaseIds": [
+      618,
+      1098
+    ],
+    "merged_AI_CaseId": "MERGED_618_1098",
+    "match_scores": [
+      61.265060240963855,
+      65.23255813953489
+    ]
+  },
+  {
+    "human_CaseId": 105,
+    "AI_CaseIds": [
+      537,
+      853
+    ],
+    "merged_AI_CaseId": "MERGED_537_853",
+    "match_scores": [
+      77.27027027027027,
+      86.01604278074866
+    ]
+  },
+  {
+    "human_CaseId": 106,
+    "AI_CaseIds": [
+      905,
+      904
+    ],
+    "merged_AI_CaseId": "MERGED_905_904",
+    "match_scores": [
+      68.67088607594937,
+      66.24183006535948
+    ]
+  },
+  {
+    "human_CaseId": 107,
+    "AI_CaseIds": [
+      410,
+      1141
+    ],
+    "merged_AI_CaseId": "MERGED_410_1141",
+    "match_scores": [
+      76.38364779874215,
+      85.22222222222221
+    ]
+  },
+  {
+    "human_CaseId": 109,
+    "AI_CaseIds": [
+      135,
+      212
+    ],
+    "merged_AI_CaseId": "MERGED_135_212",
+    "match_scores": [
+      91.60606060606061,
+      53.74045801526718
+    ]
+  },
+  {
+    "human_CaseId": 116,
+    "AI_CaseIds": [
+      436,
+      516
+    ],
+    "merged_AI_CaseId": "MERGED_436_516",
+    "match_scores": [
+      68.33333333333334,
+      73.60082304526749
+    ]
+  },
+  {
+    "human_CaseId": 122,
+    "AI_CaseIds": [
+      323,
+      324
+    ],
+    "merged_AI_CaseId": "MERGED_323_324",
+    "match_scores": [
+      68.94308943089432,
+      61.53846153846154
+    ]
+  },
+  {
+    "human_CaseId": 130,
+    "AI_CaseIds": [
+      55,
+      1033
+    ],
+    "merged_AI_CaseId": "MERGED_55_1033",
+    "match_scores": [
+      50.4109589041096,
+      72.77777777777777
+    ]
+  },
+  {
+    "human_CaseId": 134,
+    "AI_CaseIds": [
+      199,
+      502
+    ],
+    "merged_AI_CaseId": "MERGED_199_502",
+    "match_scores": [
+      72.18875502008032,
+      77.32931726907631
+    ]
+  },
+  {
+    "human_CaseId": 135,
+    "AI_CaseIds": [
+      115,
+      117
+    ],
+    "merged_AI_CaseId": "MERGED_115_117",
+    "match_scores": [
+      52.98561151079137,
+      70.4587155963303
+    ]
+  },
+  {
+    "human_CaseId": 142,
+    "AI_CaseIds": [
+      686,
+      1150
+    ],
+    "merged_AI_CaseId": "MERGED_686_1150",
+    "match_scores": [
+      56.14285714285714,
+      68.33333333333334
+    ]
+  },
+  {
+    "human_CaseId": 148,
+    "AI_CaseIds": [
+      625,
+      1163
+    ],
+    "merged_AI_CaseId": "MERGED_625_1163",
+    "match_scores": [
+      93.57142857142857,
+      69.67787114845939
+    ]
+  },
+  {
+    "human_CaseId": 181,
+    "AI_CaseIds": [
+      183,
+      398
+    ],
+    "merged_AI_CaseId": "MERGED_183_398",
+    "match_scores": [
+      55.0,
+      61.48318042813456
+    ]
+  },
+  {
+    "human_CaseId": 185,
+    "AI_CaseIds": [
+      184,
+      399
+    ],
+    "merged_AI_CaseId": "MERGED_184_399",
+    "match_scores": [
+      61.8867924528302,
+      64.61538461538463
+    ]
+  },
+  {
+    "human_CaseId": 187,
+    "AI_CaseIds": [
+      268,
+      1116
+    ],
+    "merged_AI_CaseId": "MERGED_268_1116",
+    "match_scores": [
+      79.69565217391305,
+      65.58558558558559
+    ]
+  },
+  {
+    "human_CaseId": 190,
+    "AI_CaseIds": [
+      619,
+      615
+    ],
+    "merged_AI_CaseId": "MERGED_619_615",
+    "match_scores": [
+      52.42690058479532,
+      84.36416184971098
+    ]
+  },
+  {
+    "human_CaseId": 194,
+    "AI_CaseIds": [
+      428,
+      429
+    ],
+    "merged_AI_CaseId": "MERGED_428_429",
+    "match_scores": [
+      61.93333333333334,
+      65.13333333333334
+    ]
+  },
+  {
+    "human_CaseId": 198,
+    "AI_CaseIds": [
+      597,
+      302
+    ],
+    "merged_AI_CaseId": "MERGED_597_302",
+    "match_scores": [
+      71.7741935483871,
+      76.27659574468086
+    ]
+  },
+  {
+    "human_CaseId": 207,
+    "AI_CaseIds": [
+      380,
+      320
+    ],
+    "merged_AI_CaseId": "MERGED_380_320",
+    "match_scores": [
+      60.160000000000004,
+      62.545454545454554
+    ]
+  },
+  {
+    "human_CaseId": 211,
+    "AI_CaseIds": [
+      111,
+      113
+    ],
+    "merged_AI_CaseId": "MERGED_111_113",
+    "match_scores": [
+      72.33333333333334,
+      63.4710743801653
+    ]
+  },
+  {
+    "human_CaseId": 214,
+    "AI_CaseIds": [
+      1127,
+      1103
+    ],
+    "merged_AI_CaseId": "MERGED_1127_1103",
+    "match_scores": [
+      63.172043010752695,
+      63.172043010752695
+    ]
+  },
+  {
+    "human_CaseId": 224,
+    "AI_CaseIds": [
+      185,
+      400
+    ],
+    "merged_AI_CaseId": "MERGED_185_400",
+    "match_scores": [
+      66.61290322580646,
+      72.06798866855524
+    ]
+  },
+  {
+    "human_CaseId": 228,
+    "AI_CaseIds": [
+      736,
+      940
+    ],
+    "merged_AI_CaseId": "MERGED_736_940",
+    "match_scores": [
+      79.53781512605042,
+      53.58156028368795
+    ]
+  },
+  {
+    "human_CaseId": 242,
+    "AI_CaseIds": [
+      293,
+      1052
+    ],
+    "merged_AI_CaseId": "MERGED_293_1052",
+    "match_scores": [
+      92.62376237623762,
+      71.11111111111111
+    ]
+  },
+  {
+    "human_CaseId": 243,
+    "AI_CaseIds": [
+      1140,
+      1139
+    ],
+    "merged_AI_CaseId": "MERGED_1140_1139",
+    "match_scores": [
+      79.05882352941177,
+      64.65517241379311
+    ]
+  },
+  {
+    "human_CaseId": 251,
+    "AI_CaseIds": [
+      730,
+      605
+    ],
+    "merged_AI_CaseId": "MERGED_730_605",
+    "match_scores": [
+      62.83505154639175,
+      77.80373831775701
+    ]
+  },
+  {
+    "human_CaseId": 268,
+    "AI_CaseIds": [
+      87,
+      343
+    ],
+    "merged_AI_CaseId": "MERGED_87_343",
+    "match_scores": [
+      87.32876712328768,
+      90.15151515151516
+    ]
+  },
+  {
+    "human_CaseId": 271,
+    "AI_CaseIds": [
+      96,
+      98
+    ],
+    "merged_AI_CaseId": "MERGED_96_98",
+    "match_scores": [
+      54.85714285714286,
+      54.054054054054056
+    ]
+  },
+  {
+    "human_CaseId": 283,
+    "AI_CaseIds": [
+      981,
+      762
+    ],
+    "merged_AI_CaseId": "MERGED_981_762",
+    "match_scores": [
+      65.87947882736157,
+      69.75620975160993
+    ]
+  },
+  {
+    "human_CaseId": 284,
+    "AI_CaseIds": [
+      763,
+      278
+    ],
+    "merged_AI_CaseId": "MERGED_763_278",
+    "match_scores": [
+      88.07134681419306,
+      57.912295425933706
+    ]
+  },
+  {
+    "human_CaseId": 285,
+    "AI_CaseIds": [
+      764,
+      279
+    ],
+    "merged_AI_CaseId": "MERGED_764_279",
+    "match_scores": [
+      66.37614678899082,
+      81.23255813953487
+    ]
+  },
+  {
+    "human_CaseId": 286,
+    "AI_CaseIds": [
+      765,
+      280
+    ],
+    "merged_AI_CaseId": "MERGED_765_280",
+    "match_scores": [
+      71.98630136986301,
+      55.38461538461539
+    ]
+  },
+  {
+    "human_CaseId": 290,
+    "AI_CaseIds": [
+      147,
+      148
+    ],
+    "merged_AI_CaseId": "MERGED_147_148",
+    "match_scores": [
+      76.71428571428572,
+      79.8
+    ]
+  },
+  {
+    "human_CaseId": 295,
+    "AI_CaseIds": [
+      152,
+      153
+    ],
+    "merged_AI_CaseId": "MERGED_152_153",
+    "match_scores": [
+      62.19081272084806,
+      65.17119244391972
+    ]
+  },
+  {
+    "human_CaseId": 307,
+    "AI_CaseIds": [
+      106,
+      800
+    ],
+    "merged_AI_CaseId": "MERGED_106_800",
+    "match_scores": [
+      69.3119266055046,
+      76.42857142857142
+    ]
+  },
+  {
+    "human_CaseId": 321,
+    "AI_CaseIds": [
+      821,
+      479
+    ],
+    "merged_AI_CaseId": "MERGED_821_479",
+    "match_scores": [
+      81.20689655172414,
+      83.57142857142858
+    ]
+  },
+  {
+    "human_CaseId": 328,
+    "AI_CaseIds": [
+      486,
+      32
+    ],
+    "merged_AI_CaseId": "MERGED_486_32",
+    "match_scores": [
+      55.0,
+      50.2542372881356
+    ]
+  },
+  {
+    "human_CaseId": 333,
+    "AI_CaseIds": [
+      31,
+      272
+    ],
+    "merged_AI_CaseId": "MERGED_31_272",
+    "match_scores": [
+      79.0,
+      72.70491803278688
+    ]
+  },
+  {
+    "human_CaseId": 358,
+    "AI_CaseIds": [
+      1051,
+      171
+    ],
+    "merged_AI_CaseId": "MERGED_1051_171",
+    "match_scores": [
+      89.48275862068965,
+      72.93103448275862
+    ]
+  },
+  {
+    "human_CaseId": 360,
+    "AI_CaseIds": [
+      174,
+      175
+    ],
+    "merged_AI_CaseId": "MERGED_174_175",
+    "match_scores": [
+      90.15151515151516,
+      63.0
+    ]
+  },
+  {
+    "human_CaseId": 373,
+    "AI_CaseIds": [
+      921,
+      344
+    ],
+    "merged_AI_CaseId": "MERGED_921_344",
+    "match_scores": [
+      60.30395136778116,
+      65.57377049180329
+    ]
+  },
+  {
+    "human_CaseId": 383,
+    "AI_CaseIds": [
+      346,
+      347
+    ],
+    "merged_AI_CaseId": "MERGED_346_347",
+    "match_scores": [
+      58.591549295774655,
+      58.94736842105264
+    ]
+  },
+  {
+    "human_CaseId": 391,
+    "AI_CaseIds": [
+      830,
+      675
+    ],
+    "merged_AI_CaseId": "MERGED_830_675",
+    "match_scores": [
+      79.70588235294119,
+      57.142857142857146
+    ]
+  },
+  {
+    "human_CaseId": 392,
+    "AI_CaseIds": [
+      831,
+      678
+    ],
+    "merged_AI_CaseId": "MERGED_831_678",
+    "match_scores": [
+      68.16143497757848,
+      84.59641255605382
+    ]
+  },
+  {
+    "human_CaseId": 395,
+    "AI_CaseIds": [
+      683,
+      684
+    ],
+    "merged_AI_CaseId": "MERGED_683_684",
+    "match_scores": [
+      58.18181818181819,
+      70.0
+    ]
+  },
+  {
+    "human_CaseId": 404,
+    "AI_CaseIds": [
+      862,
+      123
+    ],
+    "merged_AI_CaseId": "MERGED_862_123",
+    "match_scores": [
+      69.85714285714286,
+      90.42857142857143
+    ]
+  },
+  {
+    "human_CaseId": 431,
+    "AI_CaseIds": [
+      494,
+      627
+    ],
+    "merged_AI_CaseId": "MERGED_494_627",
+    "match_scores": [
+      83.05970149253731,
+      69.4927536231884
+    ]
+  },
+  {
+    "human_CaseId": 432,
+    "AI_CaseIds": [
+      495,
+      628
+    ],
+    "merged_AI_CaseId": "MERGED_495_628",
+    "match_scores": [
+      87.32876712328768,
+      88.51351351351352
+    ]
+  },
+  {
+    "human_CaseId": 444,
+    "AI_CaseIds": [
+      670,
+      845
+    ],
+    "merged_AI_CaseId": "MERGED_670_845",
+    "match_scores": [
+      73.18181818181819,
+      60.25252525252525
+    ]
+  },
+  {
+    "human_CaseId": 445,
+    "AI_CaseIds": [
+      671,
+      846
+    ],
+    "merged_AI_CaseId": "MERGED_671_846",
+    "match_scores": [
+      67.3015873015873,
+      84.29133858267717
+    ]
+  },
+  {
+    "human_CaseId": 446,
+    "AI_CaseIds": [
+      672,
+      847
+    ],
+    "merged_AI_CaseId": "MERGED_672_847",
+    "match_scores": [
+      77.85714285714286,
+      91.48780487804878
+    ]
+  },
+  {
+    "human_CaseId": 456,
+    "AI_CaseIds": [
+      726,
+      967
+    ],
+    "merged_AI_CaseId": "MERGED_726_967",
+    "match_scores": [
+      74.8051948051948,
+      60.689655172413794
+    ]
+  },
+  {
+    "human_CaseId": 457,
+    "AI_CaseIds": [
+      727,
+      968
+    ],
+    "merged_AI_CaseId": "MERGED_727_968",
+    "match_scores": [
+      82.55555555555556,
+      64.0
+    ]
+  },
+  {
+    "human_CaseId": 479,
+    "AI_CaseIds": [
+      415,
+      325
+    ],
+    "merged_AI_CaseId": "MERGED_415_325",
+    "match_scores": [
+      53.0,
+      77.31578947368422
+    ]
+  },
+  {
+    "human_CaseId": 481,
+    "AI_CaseIds": [
+      238,
+      327
+    ],
+    "merged_AI_CaseId": "MERGED_238_327",
+    "match_scores": [
+      54.550561797752806,
+      62.15789473684211
+    ]
+  },
+  {
+    "human_CaseId": 482,
+    "AI_CaseIds": [
+      326,
+      328
+    ],
+    "merged_AI_CaseId": "MERGED_326_328",
+    "match_scores": [
+      57.56157635467981,
+      69.30303030303031
+    ]
+  },
+  {
+    "human_CaseId": 492,
+    "AI_CaseIds": [
+      423,
+      757
+    ],
+    "merged_AI_CaseId": "MERGED_423_757",
+    "match_scores": [
+      53.83177570093459,
+      61.82926829268294
+    ]
+  },
+  {
+    "human_CaseId": 496,
+    "AI_CaseIds": [
+      1088,
+      384
+    ],
+    "merged_AI_CaseId": "MERGED_1088_384",
+    "match_scores": [
+      69.4927536231884,
+      51.026490066225165
+    ]
+  },
+  {
+    "human_CaseId": 513,
+    "AI_CaseIds": [
+      170,
+      20
+    ],
+    "merged_AI_CaseId": "MERGED_170_20",
+    "match_scores": [
+      79.0,
+      65.72614107883817
+    ]
+  },
+  {
+    "human_CaseId": 520,
+    "AI_CaseIds": [
+      311,
+      314
+    ],
+    "merged_AI_CaseId": "MERGED_311_314",
+    "match_scores": [
+      56.21212121212122,
+      80.45454545454545
+    ]
+  },
+  {
+    "human_CaseId": 526,
+    "AI_CaseIds": [
+      1171,
+      1170
+    ],
+    "merged_AI_CaseId": "MERGED_1171_1170",
+    "match_scores": [
+      63.88888888888889,
+      59.70588235294118
+    ]
+  },
+  {
+    "human_CaseId": 555,
+    "AI_CaseIds": [
+      663,
+      496
+    ],
+    "merged_AI_CaseId": "MERGED_663_496",
+    "match_scores": [
+      60.28301886792453,
+      66.30434782608695
+    ]
+  },
+  {
+    "human_CaseId": 560,
+    "AI_CaseIds": [
+      947,
+      688
+    ],
+    "merged_AI_CaseId": "MERGED_947_688",
+    "match_scores": [
+      69.55938697318007,
+      69.46808510638297
+    ]
+  },
+  {
+    "human_CaseId": 567,
+    "AI_CaseIds": [
+      364,
+      982
+    ],
+    "merged_AI_CaseId": "MERGED_364_982",
+    "match_scores": [
+      82.45098039215686,
+      64.65517241379311
+    ]
+  },
+  {
+    "human_CaseId": 575,
+    "AI_CaseIds": [
+      254,
+      1016
+    ],
+    "merged_AI_CaseId": "MERGED_254_1016",
+    "match_scores": [
+      71.35135135135135,
+      54.73684210526316
+    ]
+  },
+  {
+    "human_CaseId": 591,
+    "AI_CaseIds": [
+      955,
+      956
+    ],
+    "merged_AI_CaseId": "MERGED_955_956",
+    "match_scores": [
+      76.02325581395348,
+      72.73195876288659
+    ]
+  },
+  {
+    "human_CaseId": 598,
+    "AI_CaseIds": [
+      1062,
+      41
+    ],
+    "merged_AI_CaseId": "MERGED_1062_41",
+    "match_scores": [
+      73.33333333333333,
+      81.83544303797468
+    ]
+  },
+  {
+    "human_CaseId": 610,
+    "AI_CaseIds": [
+      53,
+      995
+    ],
+    "merged_AI_CaseId": "MERGED_53_995",
+    "match_scores": [
+      76.73228346456693,
+      55.92233009708738
+    ]
+  },
+  {
+    "human_CaseId": 632,
+    "AI_CaseIds": [
+      158,
+      569
+    ],
+    "merged_AI_CaseId": "MERGED_158_569",
+    "match_scores": [
+      53.55421686746988,
+      81.50205761316873
+    ]
+  },
+  {
+    "human_CaseId": 635,
+    "AI_CaseIds": [
+      572,
+      305
+    ],
+    "merged_AI_CaseId": "MERGED_572_305",
+    "match_scores": [
+      64.0,
+      89.83870967741937
+    ]
+  },
+  {
+    "human_CaseId": 652,
+    "AI_CaseIds": [
+      789,
+      450
+    ],
+    "merged_AI_CaseId": "MERGED_789_450",
+    "match_scores": [
+      74.17808219178082,
+      88.51351351351352
+    ]
+  },
+  {
+    "human_CaseId": 653,
+    "AI_CaseIds": [
+      781,
+      452
+    ],
+    "merged_AI_CaseId": "MERGED_781_452",
+    "match_scores": [
+      68.33333333333334,
+      75.6060606060606
+    ]
+  },
+  {
+    "human_CaseId": 657,
+    "AI_CaseIds": [
+      456,
+      1152
+    ],
+    "merged_AI_CaseId": "MERGED_456_1152",
+    "match_scores": [
+      86.35135135135135,
+      88.51351351351352
+    ]
+  },
+  {
+    "human_CaseId": 658,
+    "AI_CaseIds": [
+      457,
+      1153
+    ],
+    "merged_AI_CaseId": "MERGED_457_1153",
+    "match_scores": [
+      85.0,
+      85.0
+    ]
+  },
+  {
+    "human_CaseId": 659,
+    "AI_CaseIds": [
+      458,
+      1154
+    ],
+    "merged_AI_CaseId": "MERGED_458_1154",
+    "match_scores": [
+      61.71428571428572,
+      65.45454545454545
+    ]
+  },
+  {
+    "human_CaseId": 660,
+    "AI_CaseIds": [
+      459,
+      1155
+    ],
+    "merged_AI_CaseId": "MERGED_459_1155",
+    "match_scores": [
+      82.2,
+      85.4
+    ]
+  },
+  {
+    "human_CaseId": 670,
+    "AI_CaseIds": [
+      706,
+      708
+    ],
+    "merged_AI_CaseId": "MERGED_706_708",
+    "match_scores": [
+      80.0,
+      86.11111111111111
+    ]
+  },
+  {
+    "human_CaseId": 671,
+    "AI_CaseIds": [
+      709,
+      441
+    ],
+    "merged_AI_CaseId": "MERGED_709_441",
+    "match_scores": [
+      72.82178217821783,
+      83.43373493975903
+    ]
+  },
+  {
+    "human_CaseId": 684,
+    "AI_CaseIds": [
+      746,
+      913
+    ],
+    "merged_AI_CaseId": "MERGED_746_913",
+    "match_scores": [
+      77.6086956521739,
+      87.94117647058823
+    ]
+  },
+  {
+    "human_CaseId": 687,
+    "AI_CaseIds": [
+      916,
+      930
+    ],
+    "merged_AI_CaseId": "MERGED_916_930",
+    "match_scores": [
+      69.85915492957746,
+      69.85915492957746
+    ]
+  },
+  {
+    "human_CaseId": 688,
+    "AI_CaseIds": [
+      917,
+      931
+    ],
+    "merged_AI_CaseId": "MERGED_917_931",
+    "match_scores": [
+      77.56716417910448,
+      73.92215568862275
+    ]
+  },
+  {
+    "human_CaseId": 689,
+    "AI_CaseIds": [
+      918,
+      932
+    ],
+    "merged_AI_CaseId": "MERGED_918_932",
+    "match_scores": [
+      56.88888888888889,
+      77.56983240223465
+    ]
+  },
+  {
+    "human_CaseId": 697,
+    "AI_CaseIds": [
+      563,
+      1074
+    ],
+    "merged_AI_CaseId": "MERGED_563_1074",
+    "match_scores": [
+      51.33802816901408,
+      52.087227414330215
+    ]
+  },
+  {
+    "human_CaseId": 698,
+    "AI_CaseIds": [
+      565,
+      1076
+    ],
+    "merged_AI_CaseId": "MERGED_565_1076",
+    "match_scores": [
+      72.55395683453237,
+      82.77777777777777
+    ]
+  },
+  {
+    "human_CaseId": 717,
+    "AI_CaseIds": [
+      610,
+      1002
+    ],
+    "merged_AI_CaseId": "MERGED_610_1002",
+    "match_scores": [
+      69.68354430379748,
+      74.74025974025975
+    ]
+  },
+  {
+    "human_CaseId": 729,
+    "AI_CaseIds": [
+      777,
+      711
+    ],
+    "merged_AI_CaseId": "MERGED_777_711",
+    "match_scores": [
+      90.15151515151516,
+      90.15151515151516
+    ]
+  },
+  {
+    "human_CaseId": 730,
+    "AI_CaseIds": [
+      778,
+      713
+    ],
+    "merged_AI_CaseId": "MERGED_778_713",
+    "match_scores": [
+      90.48717948717949,
+      91.26943005181349
+    ]
+  },
+  {
+    "human_CaseId": 731,
+    "AI_CaseIds": [
+      779,
+      714
+    ],
+    "merged_AI_CaseId": "MERGED_779_714",
+    "match_scores": [
+      53.33333333333334,
+      58.45679012345679
+    ]
+  },
+  {
+    "human_CaseId": 737,
+    "AI_CaseIds": [
+      712,
+      720
+    ],
+    "merged_AI_CaseId": "MERGED_712_720",
+    "match_scores": [
+      90.55555555555556,
+      51.721311475409834
+    ]
+  },
+  {
+    "human_CaseId": 750,
+    "AI_CaseIds": [
+      14,
+      907
+    ],
+    "merged_AI_CaseId": "MERGED_14_907",
+    "match_scores": [
+      72.82758620689656,
+      66.06451612903226
+    ]
+  },
+  {
+    "human_CaseId": 753,
+    "AI_CaseIds": [
+      910,
+      911
+    ],
+    "merged_AI_CaseId": "MERGED_910_911",
+    "match_scores": [
+      78.55658198614319,
+      79.71464019851116
+    ]
+  },
+  {
+    "human_CaseId": 758,
+    "AI_CaseIds": [
+      190,
+      888
+    ],
+    "merged_AI_CaseId": "MERGED_190_888",
+    "match_scores": [
+      56.864654333008765,
+      69.86138613861387
+    ]
+  },
+  {
+    "human_CaseId": 759,
+    "AI_CaseIds": [
+      191,
+      889
+    ],
+    "merged_AI_CaseId": "MERGED_191_889",
+    "match_scores": [
+      73.18181818181819,
+      75.6060606060606
+    ]
+  },
+  {
+    "human_CaseId": 771,
+    "AI_CaseIds": [
+      554,
+      219
+    ],
+    "merged_AI_CaseId": "MERGED_554_219",
+    "match_scores": [
+      64.0,
+      64.23076923076923
+    ]
+  },
+  {
+    "human_CaseId": 782,
+    "AI_CaseIds": [
+      884,
+      657
+    ],
+    "merged_AI_CaseId": "MERGED_884_657",
+    "match_scores": [
+      50.12048192771085,
+      80.08474576271188
+    ]
+  },
+  {
+    "human_CaseId": 783,
+    "AI_CaseIds": [
+      885,
+      658
+    ],
+    "merged_AI_CaseId": "MERGED_885_658",
+    "match_scores": [
+      67.14285714285715,
+      72.05426356589147
+    ]
+  },
+  {
+    "human_CaseId": 793,
+    "AI_CaseIds": [
+      699,
+      1010
+    ],
+    "merged_AI_CaseId": "MERGED_699_1010",
+    "match_scores": [
+      58.18181818181819,
+      59.25925925925927
+    ]
+  },
+  {
+    "human_CaseId": 794,
+    "AI_CaseIds": [
+      700,
+      1011
+    ],
+    "merged_AI_CaseId": "MERGED_700_1011",
+    "match_scores": [
+      62.4113475177305,
+      76.5217391304348
+    ]
+  },
+  {
+    "human_CaseId": 812,
+    "AI_CaseIds": [
+      564,
+      1075
+    ],
+    "merged_AI_CaseId": "MERGED_564_1075",
+    "match_scores": [
+      50.351351351351354,
+      51.21621621621621
+    ]
+  },
+  {
+    "human_CaseId": 817,
+    "AI_CaseIds": [
+      1009,
+      1013
+    ],
+    "merged_AI_CaseId": "MERGED_1009_1013",
+    "match_scores": [
+      55.4040404040404,
+      65.9090909090909
+    ]
+  },
+  {
+    "human_CaseId": 819,
+    "AI_CaseIds": [
+      1147,
+      72
+    ],
+    "merged_AI_CaseId": "MERGED_1147_72",
+    "match_scores": [
+      81.28571428571428,
+      75.57142857142857
+    ]
+  },
+  {
+    "human_CaseId": 823,
+    "AI_CaseIds": [
+      30,
+      35
+    ],
+    "merged_AI_CaseId": "MERGED_30_35",
+    "match_scores": [
+      57.89855072463768,
+      75.8450704225352
+    ]
+  },
+  {
+    "human_CaseId": 835,
+    "AI_CaseIds": [
+      54,
+      996
+    ],
+    "merged_AI_CaseId": "MERGED_54_996",
+    "match_scores": [
+      62.4390243902439,
+      74.50413223140495
+    ]
+  },
+  {
+    "human_CaseId": 839,
+    "AI_CaseIds": [
+      755,
+      941
+    ],
+    "merged_AI_CaseId": "MERGED_755_941",
+    "match_scores": [
+      84.38053097345133,
+      67.0
+    ]
+  },
+  {
+    "human_CaseId": 841,
+    "AI_CaseIds": [
+      644,
+      207
+    ],
+    "merged_AI_CaseId": "MERGED_644_207",
+    "match_scores": [
+      73.85057471264368,
+      70.17241379310346
+    ]
+  },
+  {
+    "human_CaseId": 856,
+    "AI_CaseIds": [
+      440,
+      902
+    ],
+    "merged_AI_CaseId": "MERGED_440_902",
+    "match_scores": [
+      84.25373134328359,
+      88.43283582089553
+    ]
+  },
+  {
+    "human_CaseId": 871,
+    "AI_CaseIds": [
+      532,
+      133
+    ],
+    "merged_AI_CaseId": "MERGED_532_133",
+    "match_scores": [
+      80.0,
+      60.377358490566046
+    ]
+  },
+  {
+    "human_CaseId": 873,
+    "AI_CaseIds": [
+      295,
+      382
+    ],
+    "merged_AI_CaseId": "MERGED_295_382",
+    "match_scores": [
+      92.57575757575758,
+      95.0
+    ]
+  },
+  {
+    "human_CaseId": 877,
+    "AI_CaseIds": [
+      600,
+      635
+    ],
+    "merged_AI_CaseId": "MERGED_600_635",
+    "match_scores": [
+      85.3448275862069,
+      86.72413793103449
+    ]
+  },
+  {
+    "human_CaseId": 880,
+    "AI_CaseIds": [
+      231,
+      137
+    ],
+    "merged_AI_CaseId": "MERGED_231_137",
+    "match_scores": [
+      50.143603133159274,
+      82.33812949640287
+    ]
+  },
+  {
+    "human_CaseId": 882,
+    "AI_CaseIds": [
+      216,
+      217
+    ],
+    "merged_AI_CaseId": "MERGED_216_217",
+    "match_scores": [
+      81.3157894736842,
+      82.2
+    ]
+  },
+  {
+    "human_CaseId": 883,
+    "AI_CaseIds": [
+      1109,
+      653
+    ],
+    "merged_AI_CaseId": "MERGED_1109_653",
+    "match_scores": [
+      89.54117647058824,
+      67.97136038186157
+    ]
+  },
+  {
+    "human_CaseId": 888,
+    "AI_CaseIds": [
+      642,
+      205
+    ],
+    "merged_AI_CaseId": "MERGED_642_205",
+    "match_scores": [
+      89.10526315789474,
+      93.18181818181819
+    ]
+  },
+  {
+    "human_CaseId": 899,
+    "AI_CaseIds": [
+      645,
+      208
+    ],
+    "merged_AI_CaseId": "MERGED_645_208",
+    "match_scores": [
+      76.5929203539823,
+      82.36842105263158
+    ]
+  },
+  {
+    "human_CaseId": 905,
+    "AI_CaseIds": [
+      298,
+      381
+    ],
+    "merged_AI_CaseId": "MERGED_298_381",
+    "match_scores": [
+      88.19148936170212,
+      89.34343434343434
+    ]
+  },
+  {
+    "human_CaseId": 907,
+    "AI_CaseIds": [
+      643,
+      206
+    ],
+    "merged_AI_CaseId": "MERGED_643_206",
+    "match_scores": [
+      69.27835051546393,
+      70.0
+    ]
+  }
+]
