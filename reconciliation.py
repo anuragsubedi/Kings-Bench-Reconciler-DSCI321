@@ -10,6 +10,9 @@ class KingsBenchReconciler:
         self.gt_data = gt_data
         self.ai_data = ai_data
         
+        # Counter for generating new Integer IDs for merged cases
+        self.merge_id_counter = 10000
+        
         # Pre-indexing AI data by image_num for O(1) lookup during candidate filtering
         self.ai_by_image = defaultdict(list)
         for idx, case in enumerate(ai_data):
@@ -27,16 +30,14 @@ class KingsBenchReconciler:
         ai_names = " ".join(ai_case.get('plaintiffs', []) + ai_case.get('defendants', []))
         
         # 2. Name Matching (Heavy Weight)
-        # token_sort_ratio helps if "Thomas Lavour" becomes "Lavour Thomas"
         name_score = fuzz.token_sort_ratio(gt_names, ai_names)
         
-        # 3. Context Bonus (County/Plea)
+        # 3. Context Bonus (County)
         context_score = 0
-        # Normalize strings to lowercase for comparison
         gt_county = str(gt_case.get('county', '')).lower()
         ai_county = str(ai_case.get('county', '')).lower()
-        
-        # Partial ratio helps matches like "Herts" vs "Hertfordshire"
+
+        # Partial ratio helps matches like "Herts" vs "Hertfordshire"        
         if fuzz.partial_ratio(gt_county, ai_county) > 80:
             context_score += 15
             
@@ -52,7 +53,7 @@ class KingsBenchReconciler:
             penalty = 20
         else:
             penalty = 0
-        
+
         # Final calculation
         final_score = (name_score * 0.8) + context_score - penalty
         return max(0, min(100, final_score))
@@ -70,7 +71,7 @@ class KingsBenchReconciler:
         # We initialize with a high cost (infinity) so unrelated cases are never picked.
         cost_matrix = np.full((num_gt * 2, num_ai), 10000.0)
         
-        print("Building Cost Matrix with Candidate Filtering...")
+        print(f"Building Cost Matrix for {num_gt} GT cases and {num_ai} AI candidates...")
         
         # 2. Fill Matrix (Sparse approach using N-1, N, N+1)
         for gt_idx, gt_case in enumerate(self.gt_data):
@@ -88,7 +89,7 @@ class KingsBenchReconciler:
                 if score >= similarity_threshold:
                     # Convert Score to Cost (100 - Score)
                     cost = 100.0 - score
-                    
+
                     # Assign cost to BOTH slots for this GT case
                     # Slot 1 (Primary)
                     cost_matrix[gt_idx, ai_global_idx] = cost
@@ -110,7 +111,7 @@ class KingsBenchReconciler:
                 continue # Ignore forced matches between unrelated cases
                 
             similarity = 100.0 - cost
-            
+
             # Map the row back to the original GT index
             # If row is 500 and num_gt is 500, then actual_gt_idx is 0 (Slot 2)
             actual_gt_idx = row % num_gt
@@ -120,66 +121,101 @@ class KingsBenchReconciler:
                 "score": similarity
             }
             raw_matches[actual_gt_idx].append(match_data)
-        print(raw_matches.substring(0, 100))
+            
         return self.generate_reports(raw_matches)
 
     def generate_reports(self, raw_matches):
         """
-        Generates the two requested JSON artifacts.
+        Generates the two JSON artifacts:
+        - split_cases_report.json: A list of split cases with their constituent AI IDs and merged ID.
+        - master_reconciliation.json: A list of all reconciled cases with their human and AI data.
         """
         split_cases_report = []
         master_reconciliation = []
         
+        # Iterate through matched results
         for gt_idx, matched_ai_list in raw_matches.items():
             gt_case = self.gt_data[gt_idx]
             
-            # Check if it's a split case (2 matches) or single (1 match)
+            # Check for Split
             is_split = len(matched_ai_list) > 1
             
-            ai_case_ids = [m['ai_case']['ai_caseid'] for m in matched_ai_list]
-            
-            # Logic for Merging
             if is_split:
-                # Sort by image number to maintain text flow (Top -> Bottom)
+                # --- LOGIC FOR SPLIT MERGE ---
+                
+                # 1. Sort matches by image number (Top -> Bottom)
                 sorted_matches = sorted(matched_ai_list, key=lambda x: x['ai_case']['image_num'])
                 
-                # Merge IDs
-                merged_id = f"MERGED_{'_'.join(map(str, [m['ai_case']['ai_caseid'] for m in sorted_matches]))}"
+                # 2. Generate New Integer ID
+                reconciled_id = self.merge_id_counter
+                self.merge_id_counter += 1
                 
-                # Merge Text
-                text_segments = [m['ai_case'].get('full_text', '') for m in sorted_matches]
-                merged_text = " [OVERLAP_SPLIT] ".join(text_segments)
+                # 3. Create the Merged AI Object (Mirroring source schema)
+                # We concatenate lists to preserve all data for Phase 4 metrics
+                merged_plaintiffs = []
+                merged_defendants = []
+                merged_places = []
+                text_segments = []
+                constituent_ids = []
+                score_map = {}
+
+                for m in sorted_matches:
+                    case = m['ai_case']
+                    merged_plaintiffs.extend(case.get('plaintiffs', []))
+                    merged_defendants.extend(case.get('defendants', []))
+                    merged_places.extend(case.get('places', []))
+                    text_segments.append(case.get('full_text', ''))
+                    constituent_ids.append(case['ai_caseid'])
+                    score_map[str(case['ai_caseid'])] = m['score']
+
+                reconciled_ai_object = {
+                    "reconciled_id": reconciled_id,
+                    "is_split_merge": True,
+                    "constituent_ai_cases": constituent_ids,
+                    "source": "ai_htr_merged",
+                    
+                    # Merged Data Fields
+                    "image_num": sorted_matches[0]['ai_case']['image_num'], # Use top image
+                    "county": sorted_matches[0]['ai_case'].get('county', ''), # Use top county
+                    "plaintiffs": merged_plaintiffs,
+                    "defendants": merged_defendants,
+                    "places": merged_places,
+                    "full_text": " [OVERLAP_SPLIT] ".join(text_segments),
+                    
+                    # Consistent Score Structure
+                    "score": score_map
+                }
                 
                 # Add to Split Report
                 split_cases_report.append({
-                    "human_CaseId": gt_case.get('human_case_id'), # Primary Key
-                    "AI_CaseIds": [m['ai_case']['ai_caseid'] for m in sorted_matches],
-                    "merged_AI_CaseId": merged_id,
-                    "match_scores": [m['score'] for m in sorted_matches]
+                    "human_CaseId": gt_case.get('human_case_id'),
+                    "AI_CaseIds": constituent_ids,
+                    "merged_AI_CaseId": reconciled_id,
+                    "match_scores": score_map
                 })
                 
-                final_ai_record = {
-                    "reconciled_id": merged_id,
-                    "is_split_merge": True,
-                    "full_text": merged_text,
-                    "constituent_ai_cases": ai_case_ids
-                }
-                
             else:
-                # Single Match
+                # --- LOGIC FOR SINGLE MATCH ---
                 single_match = matched_ai_list[0]
-                final_ai_record = {
-                    "reconciled_id": single_match['ai_case']['ai_caseid'],
-                    "is_split_merge": False,
-                    "full_text": single_match['ai_case'].get('full_text', ''),
-                    "score": single_match['score']
+                original_case = single_match['ai_case']
+                
+                # Create a copy to avoid mutating original data
+                reconciled_ai_object = original_case.copy()
+                
+                # Add Metadata
+                reconciled_ai_object['reconciled_id'] = original_case['ai_caseid']
+                reconciled_ai_object['is_split_merge'] = False
+                
+                # Consistent Score Structure (Dictionary)
+                reconciled_ai_object['score'] = {
+                    str(original_case['ai_caseid']): single_match['score']
                 }
 
             # Add to Master JSON
             master_reconciliation.append({
-                "human_CaseId": gt_case.get('human_case_id'), # Primary Key
-                "human_data": gt_case, # Optional: include full human data for reference
-                "reconciled_ai_data": final_ai_record
+                "human_CaseId": gt_case.get('human_case_id'),
+                "human_data": gt_case, 
+                "reconciled_ai_data": reconciled_ai_object
             })
             
         return split_cases_report, master_reconciliation

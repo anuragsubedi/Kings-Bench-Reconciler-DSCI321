@@ -90,10 +90,16 @@ def load_and_convert():
             defendants_flat = flatten_ai_defendants(case.get("defendants", []))
             places = build_places_for_ai_case(case)
             
+            plea = ""
+            plea_details = ""
+
             # Construct full text for similarity matching later
             full_text_parts = plaintiffs_flat + defendants_flat + places
-            if "plea" in case and case["plea"].get("details"):
-                full_text_parts.append(case["plea"]["details"])
+            if "plea" in case:
+                plea = case["plea"].get("primary_charge", "")
+                if case["plea"].get("details"):
+                    plea_details = case["plea"]["details"]
+                    full_text_parts.append(case["plea"]["details"])
             
             std_case = {
                 "ai_caseid": idx+1,
@@ -104,6 +110,8 @@ def load_and_convert():
                 "places": places,
                 "plaintiffs": plaintiffs_flat,
                 "defendants": defendants_flat,
+                "plea": plea,
+                "plea_details": plea_details,
                 "full_text": " ".join(full_text_parts)
             }
             standardized_data.append(std_case)
