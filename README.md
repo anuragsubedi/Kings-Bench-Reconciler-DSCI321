@@ -28,7 +28,7 @@ capstone-project-ansc25/
 ├── versatile_digraph.py            # Helper class for graph visualization
 └── requirements.txt                # Python dependencies
 ```
-> ### **Note**: The final results (along with the accuracy metrics) are present in 
+> ### **Note**: The final results (along with the accuracy metrics) are present in **`FINAL_ACCURACY.json`**
 
 ## 🚀 Setup & Running Instructions
 
