@@ -5,13 +5,475 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>King's Bench Reconciliation Explorer</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Chart.js for bar/doughnut charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <!-- vis.js Network for interactive graph -->
+    <script src="https://unpkg.com/vis-network@9.1.6/standalone/umd/vis-network.min.js"></script>
 </head>
 <body>
     <div class="navbar">
         <h1>KB 27/799 Reconciliation Explorer</h1>
         <div class="nav-links">
+            <button class="nav-btn" onclick="showPage('presentation')">📽️ Presentation</button>
             <button class="nav-btn active" onclick="showPage('explorer')">Case Explorer</button>
             <button class="nav-btn" onclick="showPage('stats')">Image Statistics</button>
+            <button class="nav-btn" onclick="showPage('reconciliation')">Reconciliation</button>
+            <button class="nav-btn" onclick="showPage('accuracy')">Accuracy</button>
+            <button class="nav-btn" onclick="showPage('network')">Network Analysis</button>
+        </div>
+    </div>
+
+    <!-- PRESENTATION PAGE - Interactive Slide Presentation -->
+    <div id="presentation-page" class="page">
+        <div class="presentation-container">
+            <!-- Slide Navigation -->
+            <div class="slide-nav">
+                <button class="slide-nav-btn active" onclick="showSlide(1)">1. Overview</button>
+                <button class="slide-nav-btn" onclick="showSlide(2)">2. Data Strategy</button>
+                <button class="slide-nav-btn" onclick="showSlide(3)">3. Algorithm</button>
+                <button class="slide-nav-btn" onclick="showSlide(4)">4. Results</button>
+                <button class="slide-nav-btn" onclick="showSlide(5)">5. Historical Insight</button>
+                <button class="slide-nav-btn" onclick="showSlide(6)">6. Reflection</button>
+            </div>
+
+            <!-- Slide Content Container -->
+            <div class="slides-wrapper">
+                
+                <!-- SLIDE 1: Overview -->
+                <div class="slide active" id="slide-1">
+                    <div class="slide-header">
+                        <h1>King's Bench Plea Rolls (KB 27/799)</h1>
+                        <h2>AI-HTR Validation Pipeline</h2>
+                    </div>
+                    <div class="slide-body overview-grid">
+                        <div class="overview-card">
+                            <div class="overview-icon">📜</div>
+                            <h3>The Source</h3>
+                            <p>15th-century legal records (1461, 39 Henry VI) from the Court of King's Bench</p>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">🤖</div>
+                            <h3>The Challenge</h3>
+                            <p>Validate AI-transcribed text against human-curated ground truth data</p>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">🧩</div>
+                            <h3>The Problem</h3>
+                            <p><strong>"Split Case"</strong> — One case spans two images; AI sees 2 records, humans see 1</p>
+                        </div>
+                        <div class="overview-card">
+                            <div class="overview-icon">✅</div>
+                            <h3>The Solution</h3>
+                            <p>Two-Slot Bipartite Matching with fuzzy similarity scoring</p>
+                        </div>
+                    </div>
+                    <div class="slide-footer">
+                        <span class="slide-number">1 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(2)">Next →</button>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2: Data Strategy -->
+                <div class="slide" id="slide-2">
+                    <div class="slide-header">
+                        <h1>📁 Data Strategy</h1>
+                        <p>How we scraped the GT and mapped <code>IMG_0224</code> → <code>f 224</code></p>
+                    </div>
+                    <div class="slide-body">
+                        <div class="two-column">
+                            <div class="column">
+                                <h3>🔹 Human Ground Truth</h3>
+                                <div class="code-block">
+                                    <code>parse_kb_html_file.py</code>
+                                </div>
+                                <ul class="feature-list">
+                                    <li>Scraped from <strong>AALT website</strong> HTML table</li>
+                                    <li>Image format: <code>"f 38"</code> (face) or <code>"d 153"</code> (dorse)</li>
+                                    <li>Extracted <code>image_num</code> via regex: <code>f 38 → 38</code></li>
+                                    <li>Split plaintiffs/defendants on <code>,</code> or <code>;</code></li>
+                                </ul>
+                            </div>
+                            <div class="column">
+                                <h3>🔸 AI HTR Output</h3>
+                                <div class="code-block">
+                                    <code>parse_ai_json_file.py</code>
+                                </div>
+                                <ul class="feature-list">
+                                    <li>Structured nested JSON from AI transcription</li>
+                                    <li>Image format: <code>"IMG_0038"</code></li>
+                                    <li>Extracted <code>image_num</code> via regex: <code>IMG_0038 → 38</code></li>
+                                    <li>Flattened nested plaintiff/defendant objects</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 30px;">📊 Dataset Files</h3>
+                        <table class="dataset-table">
+                            <thead>
+                                <tr>
+                                    <th>Stage</th>
+                                    <th>File</th>
+                                    <th>Description</th>
+                                    <th>Link</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="badge badge-raw">Raw</span></td>
+                                    <td>KB_Table.html</td>
+                                    <td>Human GT scraped HTML</td>
+                                    <td><a href="/datasets/KB_Table.html" target="_blank">View →</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="badge badge-raw">Raw</span></td>
+                                    <td>AI_HTR_Output.json</td>
+                                    <td>Original AI transcription</td>
+                                    <td><a href="/datasets/AI_HTR_Output.json" target="_blank">View →</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="badge badge-processed">Processed</span></td>
+                                    <td>KB_Table_Parsed.json</td>
+                                    <td>Standardized human GT</td>
+                                    <td><a href="/datasets/KB_Table_Parsed.json" target="_blank">View →</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="badge badge-processed">Processed</span></td>
+                                    <td>standardized_ai_data.json</td>
+                                    <td>Standardized AI data</td>
+                                    <td><a href="/datasets/standardized_ai_data.json" target="_blank">View →</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="badge badge-output">Output</span></td>
+                                    <td>master_reconciliation.json</td>
+                                    <td>Final reconciled pairs</td>
+                                    <td><a href="/datasets/master_reconciliation.json" target="_blank">View →</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="badge badge-output">Output</span></td>
+                                    <td>split_cases_report.json</td>
+                                    <td>Detected split cases</td>
+                                    <td><a href="/datasets/split_cases_report.json" target="_blank">View →</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="slide-footer">
+                        <button class="nav-arrow" onclick="showSlide(1)">← Back</button>
+                        <span class="slide-number">2 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(3)">Next →</button>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3: Algorithm -->
+                <div class="slide" id="slide-3">
+                    <div class="slide-header">
+                        <h1>⚙️ The Algorithm</h1>
+                        <p>Similarity Calculation + Two-Slot Bipartite Matching</p>
+                    </div>
+                    <div class="slide-body">
+                        <!-- Similarity Engine Section -->
+                        <h3>Step 1: Similarity Calculation <code>calculate_similarity()</code></h3>
+                        <div class="algorithm-flow">
+                            <div class="flow-step">
+                                <div class="step-icon">📝</div>
+                                <div class="step-content">
+                                    <strong>Name Matching (75% weight)</strong>
+                                    <p><code>rapidfuzz.token_sort_ratio</code></p>
+                                    <p class="step-detail">Tokenize, sort alphabetically, compare. Handles OCR errors: "Thomas" vs "Thornas"</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">+</div>
+                            <div class="flow-step">
+                                <div class="step-icon">📍</div>
+                                <div class="step-content">
+                                    <strong>County Bonus (+15)</strong>
+                                    <p><code>partial_ratio > 85</code></p>
+                                    <p class="step-detail">"Herts" matches "Hertfordshire"</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">+</div>
+                            <div class="flow-step">
+                                <div class="step-icon">⚖️</div>
+                                <div class="step-content">
+                                    <strong>Plea Bonus (+10)</strong>
+                                    <p><code>token_set_ratio > 70</code></p>
+                                    <p class="step-detail">"trespass" found in "trespass: forcible entry..."</p>
+                                </div>
+                            </div>
+                            <div class="flow-arrow">−</div>
+                            <div class="flow-step penalty">
+                                <div class="step-icon">⚠️</div>
+                                <div class="step-content">
+                                    <strong>Size Penalty (−20)</strong>
+                                    <p>If |GT_persons − AI_persons| > 4</p>
+                                    <p class="step-detail">Prevents false matches with wrong cases</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Two-Slot Section -->
+                        <h3 style="margin-top: 40px;">Step 2: Two-Slot Bipartite Matching <code>run_reconciliation()</code></h3>
+                        <div class="two-slot-diagram">
+                            <div class="diagram-section">
+                                <h4>The Problem: Split Cases</h4>
+                                <div class="split-visual">
+                                    <div class="membrane">
+                                        <div class="membrane-label">Physical Membrane</div>
+                                        <div class="case-span">
+                                            <span>CASE A</span>
+                                            <span class="spans-text">(spans images)</span>
+                                        </div>
+                                    </div>
+                                    <div class="arrow-down">↓ Digitized ↓</div>
+                                    <div class="digital-split">
+                                        <div class="img-box">IMG_N<br><small>AI Case 1</small></div>
+                                        <div class="img-box">IMG_N+1<br><small>AI Case 2</small></div>
+                                    </div>
+                                    <div class="human-view">
+                                        <div class="human-box">Human: 1 Case<br><small>(spans both images)</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="diagram-section">
+                                <h4>The Solution: Two-Slot Matrix</h4>
+                                <div class="matrix-visual">
+                                    <table class="matrix-table">
+                                        <tr>
+                                            <th></th>
+                                            <th>AI_1</th>
+                                            <th>AI_2</th>
+                                            <th>AI_3</th>
+                                        </tr>
+                                        <tr>
+                                            <td class="row-label">GT_A (Slot 1)</td>
+                                            <td class="match">85</td>
+                                            <td>∞</td>
+                                            <td>∞</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="row-label">GT_A (Slot 2)</td>
+                                            <td>∞</td>
+                                            <td class="match">78</td>
+                                            <td>∞</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="row-label">GT_B (Slot 1)</td>
+                                            <td>∞</td>
+                                            <td>∞</td>
+                                            <td class="match">92</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="row-label">GT_B (Slot 2)</td>
+                                            <td>∞</td>
+                                            <td>∞</td>
+                                            <td>∞</td>
+                                        </tr>
+                                    </table>
+                                    <p class="matrix-note">Hungarian Algorithm finds optimal assignment maximizing total score</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="action-link">
+                            <button onclick="showPage('reconciliation')" class="demo-btn">→ View Reconciliation Results</button>
+                        </div>
+                    </div>
+                    <div class="slide-footer">
+                        <button class="nav-arrow" onclick="showSlide(2)">← Back</button>
+                        <span class="slide-number">3 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(4)">Next →</button>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4: Results -->
+                <div class="slide" id="slide-4">
+                    <div class="slide-header">
+                        <h1>📊 Results</h1>
+                        <p>Performance Metrics — Did the AI do well?</p>
+                    </div>
+                    <div class="slide-body">
+                        <h3>Accuracy Methodology</h3>
+                        <div class="methodology-box">
+                            <p><strong>Per-Case Calculation:</strong> For each reconciled pair (Human GT ↔ AI Prediction), we compute:</p>
+                            <ul>
+                                <li><strong>County Match:</strong> Exact case-insensitive match</li>
+                                <li><strong>Plea Match:</strong> Token overlap ≥ 70% threshold</li>
+                                <li><strong>Name Precision:</strong> % of AI names found in GT (fuzzy ≥ 90%)</li>
+                                <li><strong>Name Recall:</strong> % of GT names found in AI (fuzzy ≥ 90%)</li>
+                                <li><strong>F1 Score:</strong> Harmonic mean of Precision & Recall</li>
+                            </ul>
+                            <p><strong>System Average:</strong> Metrics averaged across all 838 reconciled cases</p>
+                        </div>
+
+                        <h3 style="margin-top: 30px;">📈 Performance Table</h3>
+                        <div class="results-grid">
+                            <div class="result-card">
+                                <div class="result-value" id="pres-county-match">69.8%</div>
+                                <div class="result-label">County Match</div>
+                                <div class="result-bar"><div class="bar-fill" style="width: 69.8%; background: #e67e22;"></div></div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value" id="pres-plea-match">87.0%</div>
+                                <div class="result-label">Plea Match</div>
+                                <div class="result-bar"><div class="bar-fill" style="width: 87%; background: #27ae60;"></div></div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value" id="pres-precision">80.2%</div>
+                                <div class="result-label">Avg Precision</div>
+                                <div class="result-bar"><div class="bar-fill" style="width: 80.2%; background: #27ae60;"></div></div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value" id="pres-recall">74.7%</div>
+                                <div class="result-label">Avg Recall</div>
+                                <div class="result-bar"><div class="bar-fill" style="width: 74.7%; background: #e67e22;"></div></div>
+                            </div>
+                            <div class="result-card highlight">
+                                <div class="result-value" id="pres-f1">76.8%</div>
+                                <div class="result-label">Avg F1 Score</div>
+                                <div class="result-bar"><div class="bar-fill" style="width: 76.8%; background: #3498db;"></div></div>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 30px;">📋 Summary Statistics</h3>
+                        <div class="stats-summary">
+                            <div class="stat-item">
+                                <span class="stat-label">Total Reconciled Pairs:</span>
+                                <span class="stat-value" id="pres-total-pairs">838</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Split-Merge Cases:</span>
+                                <span class="stat-value" id="pres-split-cases">147</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">High Confidence (≥80%):</span>
+                                <span class="stat-value" id="pres-high-conf">383</span>
+                            </div>
+                        </div>
+
+                        <div class="verdict-box">
+                            <h4>🎯 Verdict</h4>
+                            <p><strong>The AI performed reasonably well</strong> for 15th-century handwriting. Plea matching (87%) is strong due to consistent legal terminology. County matching (70%) struggles with spelling variations. Name extraction shows good precision but moderate recall — likely missing names in damaged or illegible sections.</p>
+                        </div>
+
+                        <div class="action-link">
+                            <button onclick="showPage('accuracy')" class="demo-btn">→ Explore Accuracy Details</button>
+                            <button onclick="showPage('reconciliation')" class="demo-btn secondary">→ Browse Reconciled Cases</button>
+                        </div>
+                    </div>
+                    <div class="slide-footer">
+                        <button class="nav-arrow" onclick="showSlide(3)">← Back</button>
+                        <span class="slide-number">4 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(5)">Next →</button>
+                    </div>
+                </div>
+
+                <!-- SLIDE 5: Historical Insight -->
+                <div class="slide" id="slide-5">
+                    <div class="slide-header">
+                        <h1>🏛️ Historical Insight</h1>
+                        <p>Who is the central figure in this dataset?</p>
+                    </div>
+                    <div class="slide-body">
+                        <div class="insight-grid">
+                            <div class="insight-card">
+                                <h3>👑 The Crown Dominates</h3>
+                                <div class="insight-stat">
+                                    <span class="big-number">753</span>
+                                    <span class="stat-context">of 1,175 cases (64%)</span>
+                                </div>
+                                <p><strong>"Rex" (The Crown)</strong> is the most frequent plaintiff by an overwhelming margin. This reflects the nature of King's Bench as a <em>royal court</em> handling criminal prosecutions.</p>
+                            </div>
+                            <div class="insight-card">
+                                <h3>📍 Geographic Spread</h3>
+                                <div class="insight-stat">
+                                    <span class="big-number">49</span>
+                                    <span class="stat-context">unique counties</span>
+                                </div>
+                                <p><strong>Middlesex (151)</strong>, <strong>Norfolk (89)</strong>, and <strong>London (82)</strong> top the list — reflecting population centers and proximity to Westminster.</p>
+                            </div>
+                            <div class="insight-card">
+                                <h3>🔗 Network Patterns</h3>
+                                <p>Excluding Crown cases, <strong>John Smyth</strong> appears in 13 cases (mostly as defendant). Common surnames like "John" and "William" suggest either common names or potential name-standardization issues in medieval records.</p>
+                            </div>
+                        </div>
+
+                        <div class="action-link" style="margin-top: 30px;">
+                            <button onclick="showPage('network')" class="demo-btn large">→ Explore Full Network Analysis</button>
+                        </div>
+
+                        <p class="insight-note">The Network Analysis tab shows interactive litigation graphs, county distributions, and the VersatileDigraph visualization.</p>
+                    </div>
+                    <div class="slide-footer">
+                        <button class="nav-arrow" onclick="showSlide(4)">← Back</button>
+                        <span class="slide-number">5 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(6)">Next →</button>
+                    </div>
+                </div>
+
+                <!-- SLIDE 6: Reflection -->
+                <div class="slide" id="slide-6">
+                    <div class="slide-header">
+                        <h1>💭 Reflection</h1>
+                        <p>Challenges, Limitations, and Future Work</p>
+                    </div>
+                    <div class="slide-body">
+                        <div class="reflection-section">
+                            <h3>🔥 Hardest Parts of Cleaning 15th-Century Data</h3>
+                            <div class="challenge-grid">
+                                <div class="challenge-item">
+                                    <div class="challenge-icon">🔤</div>
+                                    <h4>Name Variations</h4>
+                                    <p>No standardized spelling: "Smyth", "Smith", "Smythe" could be the same person. Medieval Latin abbreviations add complexity.</p>
+                                </div>
+                                <div class="challenge-item">
+                                    <div class="challenge-icon">📄</div>
+                                    <h4>Split Cases</h4>
+                                    <p>Physical documents don't align with digital boundaries. The "sliding window" digitization creates artificial breaks mid-case.</p>
+                                </div>
+                                <div class="challenge-item">
+                                    <div class="challenge-icon">🏷️</div>
+                                    <h4>Entity Disambiguation</h4>
+                                    <p>Is "John of London" the same as "John, husbandman of London"? Without unique identifiers, ambiguity remains.</p>
+                                </div>
+                                <div class="challenge-item">
+                                    <div class="challenge-icon">📝</div>
+                                    <h4>Data Format Mismatch</h4>
+                                    <p>Human GT is minimalist; AI output is verbose. Aligning schema required thoughtful flattening and normalization.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="reflection-section">
+                            <h3>⚠️ Limitations</h3>
+                            <ul class="limitation-list">
+                                <li><strong>Unmatched Cases:</strong> ~71 GT cases (7.8%) found no AI match above threshold — potentially damaged/illegible images</li>
+                                <li><strong>Name Threshold Sensitivity:</strong> Current 90% fuzzy threshold may be too strict for OCR-heavy errors</li>
+                                <li><strong>No Ground Truth for AI-Only Cases:</strong> Can't measure AI hallucinations (cases AI found that don't exist)</li>
+                            </ul>
+                        </div>
+
+                        <div class="reflection-section">
+                            <h3>🚀 Future Improvements</h3>
+                            <ul class="future-list">
+                                <li>Implement <strong>adaptive thresholds</strong> based on image quality metadata</li>
+                                <li>Add <strong>phonetic matching</strong> (Soundex/Metaphone) for medieval name variations</li>
+                                <li>Build <strong>entity resolution</strong> to link same person across cases</li>
+                                <li>Create <strong>confidence intervals</strong> for accuracy metrics</li>
+                            </ul>
+                        </div>
+
+                        <div class="thank-you-box">
+                            <h2>Thank You! 🎉</h2>
+                            <p>Questions?</p>
+                        </div>
+                    </div>
+                    <div class="slide-footer">
+                        <button class="nav-arrow" onclick="showSlide(5)">← Back</button>
+                        <span class="slide-number">6 / 6</span>
+                        <button class="nav-arrow" onclick="showSlide(1)">↺ Start Over</button>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -82,6 +544,238 @@
                     </thead>
                     <tbody id="stats-tbody"></tbody>
                 </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reconciliation Dashboard (Page 3) -->
+    <div id="reconciliation-page" class="page">
+        <div class="reconciliation-container">
+            <!-- Summary Stats Header -->
+            <div class="reconciliation-header">
+                <h2>Reconciliation Dashboard</h2>
+                <div class="summary-stats">
+                    <div class="stat-box">
+                        <span class="stat-value" id="total-pairs">-</span>
+                        <span class="stat-label">Total Pairs</span>
+                    </div>
+                    <div class="stat-box stat-split">
+                        <span class="stat-value" id="split-count">-</span>
+                        <span class="stat-label">Split-Merges</span>
+                    </div>
+                    <div class="stat-box stat-avg">
+                        <span class="stat-value" id="avg-score">-</span>
+                        <span class="stat-label">Avg reconciliation Score</span>
+                    </div>
+                    <div class="stat-box stat-high">
+                        <span class="stat-value" id="high-confidence">-</span>
+                        <span class="stat-label">&gt;70% Conf Match</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Status:</label>
+                    <select id="status-filter" onchange="filterReconciliation()">
+                        <option value="all">All</option>
+                        <option value="split">Split-Merges Only</option>
+                        <option value="single">Single Matches Only</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select id="recon-sort" onchange="filterReconciliation()">
+                        <option value="score-desc">Score (High → Low)</option>
+                        <option value="score-asc">Score (Low → High)</option>
+                        <option value="f1-asc">F1 (Low → High)</option>
+                        <option value="f1-desc">F1 (High → Low)</option>
+                        <option value="image-asc">Image # (Ascending)</option>
+                        <option value="image-desc">Image # (Descending)</option>
+                        <option value="human-id-asc">Human ID (Ascending)</option>
+                        <option value="human-id-desc">Human ID (Descending)</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Image #:</label>
+                    <input type="text" id="recon-image-filter" placeholder="e.g. 160" onkeyup="filterReconciliation()">
+                </div>
+                <div class="filter-group">
+                    <label>Case ID:</label>
+                    <input type="text" id="recon-caseid-filter" placeholder="Human or AI ID" onkeyup="filterReconciliation()">
+                </div>
+                <div class="filter-group">
+                    <span id="filtered-count" class="filtered-count">Showing all</span>
+                </div>
+            </div>
+
+            <!-- Match Cards Container -->
+            <div class="cards-container" id="reconciliation-cards">
+                <!-- Cards will be rendered here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Accuracy Dashboard (Page 4) -->
+    <div id="accuracy-page" class="page">
+        <div class="accuracy-container">
+            <!-- Summary Stats Header -->
+            <div class="accuracy-header">
+                <h2>Accuracy Analysis</h2>
+                <div class="summary-stats">
+                    <div class="stat-box stat-county">
+                        <span class="stat-value" id="county-accuracy">-</span>
+                        <span class="stat-label">County Match</span>
+                    </div>
+                    <div class="stat-box stat-plea">
+                        <span class="stat-value" id="plea-accuracy">-</span>
+                        <span class="stat-label">Plea Match</span>
+                    </div>
+                    <div class="stat-box stat-precision">
+                        <span class="stat-value" id="avg-precision">-</span>
+                        <span class="stat-label">Avg Precision</span>
+                    </div>
+                    <div class="stat-box stat-recall">
+                        <span class="stat-value" id="avg-recall">-</span>
+                        <span class="stat-label">Avg Recall</span>
+                    </div>
+                    <div class="stat-box stat-f1">
+                        <span class="stat-value" id="avg-f1">-</span>
+                        <span class="stat-label">Avg F1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Status:</label>
+                    <select id="accuracy-status-filter" onchange="filterAccuracy()">
+                        <option value="all">All</option>
+                        <option value="split">Split-Merges Only</option>
+                        <option value="single">Single Matches Only</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Image #:</label>
+                    <input type="text" id="accuracy-image-filter" placeholder="e.g. 160" onkeyup="filterAccuracy()">
+                </div>
+                <div class="filter-group">
+                    <label>Case ID:</label>
+                    <input type="text" id="accuracy-caseid-filter" placeholder="Human or AI ID" onkeyup="filterAccuracy()">
+                </div>
+                <div class="filter-group">
+                    <span id="accuracy-filtered-count" class="filtered-count">Showing all</span>
+                </div>
+            </div>
+
+            <!-- Accuracy Table -->
+            <div class="table-container accuracy-table-container">
+                <table id="accuracy-table">
+                    <thead>
+                        <tr>
+                            <th onclick="sortAccuracy('human_case_id')">Human ID ⬍</th>
+                            <th onclick="sortAccuracy('ai_case_id')">AI ID ⬍</th>
+                            <th onclick="sortAccuracy('image_num')">Image # ⬍</th>
+                            <th onclick="sortAccuracy('status')">Status ⬍</th>
+                            <th onclick="sortAccuracy('county_match')">County ⬍</th>
+                            <th onclick="sortAccuracy('plea_match')">Plea ⬍</th>
+                            <th onclick="sortAccuracy('name_precision')">Precision ⬍</th>
+                            <th onclick="sortAccuracy('name_recall')">Recall ⬍</th>
+                            <th onclick="sortAccuracy('name_f1')">F1 Score ⬍</th>
+                            <th onclick="sortAccuracy('score')">Match Score ⬍</th>
+                        </tr>
+                    </thead>
+                    <tbody id="accuracy-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Network Analysis Dashboard (Page 5) -->
+    <div id="network-page" class="page">
+        <div class="network-container">
+            <!-- Summary Stats Header -->
+            <div class="network-header">
+                <h2>Network Analysis</h2>
+                <div class="summary-stats">
+                    <div class="stat-box stat-individuals">
+                        <span class="stat-value" id="total-individuals">-</span>
+                        <span class="stat-label">Individuals</span>
+                    </div>
+                    <div class="stat-box stat-counties">
+                        <span class="stat-value" id="total-counties">-</span>
+                        <span class="stat-label">Counties</span>
+                    </div>
+                    <div class="stat-box stat-cases">
+                        <span class="stat-value" id="total-net-cases">-</span>
+                        <span class="stat-label">Total Cases</span>
+                    </div>
+                    <div class="stat-box stat-crown">
+                        <span class="stat-value" id="crown-cases">-</span>
+                        <span class="stat-label">Crown Cases</span>
+                    </div>
+                    <div class="stat-box stat-edges">
+                        <span class="stat-value" id="total-edges">-</span>
+                        <span class="stat-label">Litigation Links</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Grid -->
+            <div class="network-charts-grid">
+                <!-- Row 1: Main Charts -->
+                <div class="chart-card chart-wide">
+                    <h3>Cases by County (Top 15)</h3>
+                    <div class="chart-container">
+                        <canvas id="county-chart"></canvas>
+                    </div>
+                </div>
+                
+                <div class="chart-card">
+                    <h3>Crown vs Private Cases</h3>
+                    <div class="chart-container chart-doughnut">
+                        <canvas id="crown-chart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Row 2: Interactive Network Graph -->
+                <div class="chart-card chart-full">
+                    <h3>Interactive Litigation Network</h3>
+                    <p class="chart-subtitle">Hover over nodes to see details. Node size = total cases. Edge thickness = case count between parties. (Excludes Crown cases)</p>
+                    <div class="network-graph-container" id="network-graph"></div>
+                </div>
+
+                <!-- Row 3: VersatileDigraph Static Visualization -->
+                <div class="chart-card chart-full">
+                    <h3>VersatileDigraph Network Visualization</h3>
+                    <p class="chart-subtitle">Static graph generated using VersatileDigraph.plot_graph() with Graphviz. Shows top 30 private litigation edges (plaintiff → defendant). Node labels show "Name: total_cases".</p>
+                    <div class="digraph-container">
+                        <img id="digraph-image" src="litigation_network.png" alt="VersatileDigraph Litigation Network">
+                    </div>
+                </div>
+
+                <!-- Row 4: Top Individuals Table with Sorting -->
+                <div class="chart-card chart-full">
+                    <h3>Most Active Individuals <span class="table-hint">(Click column headers to sort)</span></h3>
+                    <div class="table-container network-table-container">
+                        <table id="individuals-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortIndividualsTable('rank')">Rank ⬍</th>
+                                    <th onclick="sortIndividualsTable('name')">Name ⬍</th>
+                                    <th onclick="sortIndividualsTable('total_cases')">Total Cases ⬍</th>
+                                    <th onclick="sortIndividualsTable('plaintiff_count')">As Plaintiff ⬍</th>
+                                    <th onclick="sortIndividualsTable('defendant_count')">As Defendant ⬍</th>
+                                    <th>Counties</th>
+                                    <th>Occupations</th>
+                                </tr>
+                            </thead>
+                            <tbody id="individuals-tbody"></tbody>
+                        </table>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

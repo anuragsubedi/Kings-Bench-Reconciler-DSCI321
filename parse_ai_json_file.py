@@ -46,8 +46,9 @@ def flatten_ai_plaintiffs(plaintiffs_list):
     for p in plaintiffs_list:
         if p.get("entityName"):
             flat_list.append(p["entityName"])
-        if p.get("firstName"): flat_list.append(p["firstName"])
         if p.get("lastName"): flat_list.append(p["lastName"])
+        if p.get("firstName"): flat_list.append(p["firstName"])
+        
     return flat_list
 
 def build_places_for_ai_case(case):
@@ -81,8 +82,9 @@ def load_and_convert():
             ai_json = json.load(f)
             # AI data is wrapped in "cases" list
             ai_cases = ai_json.get("cases", [])
-            
+        
         for idx, case in enumerate(ai_cases):
+            
             # AI uses 'source_image_directory' like 'IMG_0038'
             img_dir = case.get("source_image_directory", "")
             
@@ -90,6 +92,11 @@ def load_and_convert():
             defendants_flat = flatten_ai_defendants(case.get("defendants", []))
             places = build_places_for_ai_case(case)
             
+            
+            # For each case in ai_cases, if the object property "isCrownPlaintiff" is true, then append a default plaintiff "Rex" to the plaintiffs_flat list
+            if case.get("isCrownPlaintiff", True) and len(plaintiffs_flat) == 0:
+                plaintiffs_flat.append("Rex")
+
             plea = ""
             plea_details = ""
 
