@@ -1,0 +1,8392 @@
+{
+  "summary": {
+    "total_cases": 838,
+    "county_match_accuracy_percent": 69.81,
+    "plea_match_accuracy_percent": 86.99,
+    "average_name_precision": 0.75,
+    "average_name_recall": 0.6991,
+    "average_name_f1_score": 0.7185
+  },
+  "case_accuracy_details": [
+    {
+      "case_id": 11,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5294,
+        "name_recall": 0.5,
+        "name_f1": 0.5143
+      }
+    },
+    {
+      "case_id": 16,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 25,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8182,
+        "name_recall": 0.8507,
+        "name_f1": 0.8341
+      }
+    },
+    {
+      "case_id": 27,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8333,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 30,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.3636,
+        "name_recall": 0.6667,
+        "name_f1": 0.4706
+      }
+    },
+    {
+      "case_id": 34,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.75,
+        "name_f1": 0.7826
+      }
+    },
+    {
+      "case_id": 39,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8667,
+        "name_recall": 0.8125,
+        "name_f1": 0.8387
+      }
+    },
+    {
+      "case_id": 40,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 41,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5,
+        "name_recall": 0.4286,
+        "name_f1": 0.4615
+      }
+    },
+    {
+      "case_id": 43,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6667,
+        "name_f1": 0.6829
+      }
+    },
+    {
+      "case_id": 44,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7,
+        "name_recall": 0.7,
+        "name_f1": 0.7
+      }
+    },
+    {
+      "case_id": 60,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.9,
+        "name_f1": 0.8182
+      }
+    },
+    {
+      "case_id": 61,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.25,
+        "name_recall": 0.4286,
+        "name_f1": 0.3158
+      }
+    },
+    {
+      "case_id": 62,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.52,
+        "name_recall": 0.5714,
+        "name_f1": 0.5445
+      }
+    },
+    {
+      "case_id": 63,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6429,
+        "name_recall": 0.4706,
+        "name_f1": 0.5434
+      }
+    },
+    {
+      "case_id": 66,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 68,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.65,
+        "name_recall": 0.8,
+        "name_f1": 0.7172
+      }
+    },
+    {
+      "case_id": 69,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 71,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 73,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.7692,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 74,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6364,
+        "name_recall": 0.7778,
+        "name_f1": 0.7
+      }
+    },
+    {
+      "case_id": 75,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.9565,
+        "name_f1": 0.9778
+      }
+    },
+    {
+      "case_id": 76,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.85,
+        "name_recall": 0.9,
+        "name_f1": 0.8743
+      }
+    },
+    {
+      "case_id": 81,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 89,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5714,
+        "name_f1": 0.5333
+      }
+    },
+    {
+      "case_id": 91,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.9333,
+        "name_recall": 0.8148,
+        "name_f1": 0.8701
+      }
+    },
+    {
+      "case_id": 93,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6818,
+        "name_recall": 0.7083,
+        "name_f1": 0.6948
+      }
+    },
+    {
+      "case_id": 97,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6765,
+        "name_recall": 0.6571,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 98,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6471,
+        "name_recall": 0.5789,
+        "name_f1": 0.6111
+      }
+    },
+    {
+      "case_id": 99,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.25,
+        "name_recall": 0.2,
+        "name_f1": 0.2222
+      }
+    },
+    {
+      "case_id": 103,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.5,
+        "name_f1": 0.6061
+      }
+    },
+    {
+      "case_id": 105,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.8,
+        "name_f1": 0.7742
+      }
+    },
+    {
+      "case_id": 106,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9167,
+        "name_recall": 0.7,
+        "name_f1": 0.7938
+      }
+    },
+    {
+      "case_id": 107,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7778,
+        "name_recall": 0.8,
+        "name_f1": 0.7887
+      }
+    },
+    {
+      "case_id": 109,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8235,
+        "name_recall": 0.8,
+        "name_f1": 0.8116
+      }
+    },
+    {
+      "case_id": 112,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.4615,
+        "name_f1": 0.5217
+      }
+    },
+    {
+      "case_id": 113,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.4167,
+        "name_f1": 0.4545
+      }
+    },
+    {
+      "case_id": 115,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.9,
+        "name_recall": 0.9,
+        "name_f1": 0.9
+      }
+    },
+    {
+      "case_id": 116,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.6429,
+        "name_f1": 0.7258
+      }
+    },
+    {
+      "case_id": 118,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 119,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 120,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 122,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6429,
+        "name_recall": 0.5714,
+        "name_f1": 0.605
+      }
+    },
+    {
+      "case_id": 124,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.4286,
+        "name_f1": 0.375
+      }
+    },
+    {
+      "case_id": 125,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5714,
+        "name_f1": 0.5333
+      }
+    },
+    {
+      "case_id": 128,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 130,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 132,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 134,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6364,
+        "name_f1": 0.56
+      }
+    },
+    {
+      "case_id": 135,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4667,
+        "name_recall": 0.5714,
+        "name_f1": 0.5138
+      }
+    },
+    {
+      "case_id": 136,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.5714,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 140,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 142,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.6667,
+        "name_f1": 0.6957
+      }
+    },
+    {
+      "case_id": 146,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 147,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.3333,
+        "name_f1": 0.3333
+      }
+    },
+    {
+      "case_id": 148,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8718,
+        "name_recall": 0.9444,
+        "name_f1": 0.9067
+      }
+    },
+    {
+      "case_id": 151,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8103,
+        "name_recall": 0.7759,
+        "name_f1": 0.7927
+      }
+    },
+    {
+      "case_id": 152,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8246,
+        "name_recall": 0.8276,
+        "name_f1": 0.8261
+      }
+    },
+    {
+      "case_id": 153,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 154,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.75,
+        "name_f1": 0.7826
+      }
+    },
+    {
+      "case_id": 155,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.8571,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 159,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6923,
+        "name_f1": 0.72
+      }
+    },
+    {
+      "case_id": 160,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6667,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 161,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.6667,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 163,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8889,
+        "name_recall": 0.7273,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 166,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9643,
+        "name_recall": 0.8983,
+        "name_f1": 0.9301
+      }
+    },
+    {
+      "case_id": 168,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.1111,
+        "name_recall": 0.125,
+        "name_f1": 0.1176
+      }
+    },
+    {
+      "case_id": 174,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9524,
+        "name_recall": 0.8571,
+        "name_f1": 0.9023
+      }
+    },
+    {
+      "case_id": 177,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 178,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 179,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 180,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 181,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2812,
+        "name_recall": 0.4118,
+        "name_f1": 0.3342
+      }
+    },
+    {
+      "case_id": 184,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5455,
+        "name_recall": 0.5,
+        "name_f1": 0.5217
+      }
+    },
+    {
+      "case_id": 185,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5714,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 186,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.3636,
+        "name_f1": 0.4211
+      }
+    },
+    {
+      "case_id": 187,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.6875,
+        "name_f1": 0.763
+      }
+    },
+    {
+      "case_id": 188,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6429,
+        "name_recall": 0.5294,
+        "name_f1": 0.5806
+      }
+    },
+    {
+      "case_id": 190,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5652,
+        "name_recall": 0.8333,
+        "name_f1": 0.6736
+      }
+    },
+    {
+      "case_id": 192,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 193,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 194,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.4444,
+        "name_f1": 0.4706
+      }
+    },
+    {
+      "case_id": 196,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 197,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.375,
+        "name_f1": 0.4615
+      }
+    },
+    {
+      "case_id": 198,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.9,
+        "name_recall": 0.7143,
+        "name_f1": 0.7965
+      }
+    },
+    {
+      "case_id": 199,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6875,
+        "name_f1": 0.7174
+      }
+    },
+    {
+      "case_id": 200,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.6364,
+        "name_f1": 0.6788
+      }
+    },
+    {
+      "case_id": 203,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.7143,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 204,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 207,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5833,
+        "name_recall": 0.5,
+        "name_f1": 0.5385
+      }
+    },
+    {
+      "case_id": 208,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7059,
+        "name_recall": 0.6452,
+        "name_f1": 0.6742
+      }
+    },
+    {
+      "case_id": 211,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6875,
+        "name_recall": 0.7143,
+        "name_f1": 0.7006
+      }
+    },
+    {
+      "case_id": 212,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 214,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 215,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.8571,
+        "name_f1": 0.8155
+      }
+    },
+    {
+      "case_id": 217,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.625,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 218,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6667,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 219,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.7143,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 220,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.8333,
+        "name_f1": 0.6977
+      }
+    },
+    {
+      "case_id": 221,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.5556,
+        "name_f1": 0.6195
+      }
+    },
+    {
+      "case_id": 224,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 225,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6471,
+        "name_recall": 0.619,
+        "name_f1": 0.6327
+      }
+    },
+    {
+      "case_id": 227,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.7,
+        "name_f1": 0.7
+      }
+    },
+    {
+      "case_id": 228,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5333,
+        "name_recall": 0.8571,
+        "name_f1": 0.6575
+      }
+    },
+    {
+      "case_id": 229,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.625,
+        "name_recall": 0.5,
+        "name_f1": 0.5556
+      }
+    },
+    {
+      "case_id": 230,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.2857,
+        "name_recall": 0.25,
+        "name_f1": 0.2667
+      }
+    },
+    {
+      "case_id": 231,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 234,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.7,
+        "name_f1": 0.7
+      }
+    },
+    {
+      "case_id": 237,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 239,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.6667,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 242,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8333,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 243,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5833,
+        "name_recall": 1.0,
+        "name_f1": 0.7368
+      }
+    },
+    {
+      "case_id": 244,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.8,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 245,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.625,
+        "name_f1": 0.6452
+      }
+    },
+    {
+      "case_id": 247,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 248,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.8571,
+        "name_f1": 0.7869
+      }
+    },
+    {
+      "case_id": 250,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.88,
+        "name_recall": 0.8333,
+        "name_f1": 0.856
+      }
+    },
+    {
+      "case_id": 251,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.8571,
+        "name_f1": 0.7792
+      }
+    },
+    {
+      "case_id": 252,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.6842,
+        "name_f1": 0.728
+      }
+    },
+    {
+      "case_id": 253,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.7895,
+        "name_f1": 0.8362
+      }
+    },
+    {
+      "case_id": 256,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9048,
+        "name_recall": 0.8261,
+        "name_f1": 0.8636
+      }
+    },
+    {
+      "case_id": 261,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.1111,
+        "name_recall": 0.0769,
+        "name_f1": 0.0909
+      }
+    },
+    {
+      "case_id": 267,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.3077,
+        "name_f1": 0.4444
+      }
+    },
+    {
+      "case_id": 268,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 271,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.9,
+        "name_recall": 1.0,
+        "name_f1": 0.9474
+      }
+    },
+    {
+      "case_id": 283,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8783,
+        "name_recall": 0.9174,
+        "name_f1": 0.8974
+      }
+    },
+    {
+      "case_id": 284,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8583,
+        "name_recall": 0.9281,
+        "name_f1": 0.8918
+      }
+    },
+    {
+      "case_id": 285,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8846,
+        "name_recall": 0.9231,
+        "name_f1": 0.9034
+      }
+    },
+    {
+      "case_id": 286,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.6667,
+        "name_f1": 0.7568
+      }
+    },
+    {
+      "case_id": 287,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.6923,
+        "name_f1": 0.7287
+      }
+    },
+    {
+      "case_id": 288,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.1818,
+        "name_recall": 0.3333,
+        "name_f1": 0.2353
+      }
+    },
+    {
+      "case_id": 289,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 290,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.96,
+        "name_recall": 0.9231,
+        "name_f1": 0.9412
+      }
+    },
+    {
+      "case_id": 291,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.0952,
+        "name_recall": 0.2222,
+        "name_f1": 0.1333
+      }
+    },
+    {
+      "case_id": 292,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5,
+        "name_f1": 0.5882
+      }
+    },
+    {
+      "case_id": 294,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 295,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7667,
+        "name_recall": 0.8478,
+        "name_f1": 0.8052
+      }
+    },
+    {
+      "case_id": 300,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8966,
+        "name_recall": 0.7419,
+        "name_f1": 0.8119
+      }
+    },
+    {
+      "case_id": 301,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7059,
+        "name_recall": 0.7059,
+        "name_f1": 0.7059
+      }
+    },
+    {
+      "case_id": 302,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9167,
+        "name_recall": 0.9,
+        "name_f1": 0.9083
+      }
+    },
+    {
+      "case_id": 303,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.9231,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 304,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 305,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6923,
+        "name_recall": 0.5625,
+        "name_f1": 0.6207
+      }
+    },
+    {
+      "case_id": 306,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 307,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 308,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.4,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 309,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7273,
+        "name_f1": 0.8421
+      }
+    },
+    {
+      "case_id": 310,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6667,
+        "name_f1": 0.7059
+      }
+    },
+    {
+      "case_id": 311,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 312,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.25,
+        "name_recall": 0.1667,
+        "name_f1": 0.2
+      }
+    },
+    {
+      "case_id": 313,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 314,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 315,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 316,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 317,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 1.0,
+        "name_f1": 0.96
+      }
+    },
+    {
+      "case_id": 318,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 319,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 320,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 321,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 322,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 323,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 324,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 325,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 326,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.25,
+        "name_f1": 0.2857
+      }
+    },
+    {
+      "case_id": 327,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.75,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 329,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.3,
+        "name_recall": 0.3333,
+        "name_f1": 0.3158
+      }
+    },
+    {
+      "case_id": 330,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 331,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 332,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.625,
+        "name_recall": 0.6,
+        "name_f1": 0.6122
+      }
+    },
+    {
+      "case_id": 333,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 335,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8182,
+        "name_f1": 0.9
+      }
+    },
+    {
+      "case_id": 336,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6364,
+        "name_recall": 0.4667,
+        "name_f1": 0.5385
+      }
+    },
+    {
+      "case_id": 337,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6875,
+        "name_recall": 0.6471,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 338,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 339,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.6,
+        "name_f1": 0.7059
+      }
+    },
+    {
+      "case_id": 340,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.7333,
+        "name_f1": 0.7857
+      }
+    },
+    {
+      "case_id": 341,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 342,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6729,
+        "name_recall": 0.6667,
+        "name_f1": 0.6698
+      }
+    },
+    {
+      "case_id": 343,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.55,
+        "name_recall": 0.4286,
+        "name_f1": 0.4818
+      }
+    },
+    {
+      "case_id": 344,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5625,
+        "name_recall": 0.5455,
+        "name_f1": 0.5538
+      }
+    },
+    {
+      "case_id": 345,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6429,
+        "name_recall": 0.5294,
+        "name_f1": 0.5806
+      }
+    },
+    {
+      "case_id": 346,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8395,
+        "name_recall": 0.8049,
+        "name_f1": 0.8218
+      }
+    },
+    {
+      "case_id": 347,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.619,
+        "name_f1": 0.642
+      }
+    },
+    {
+      "case_id": 348,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5946,
+        "name_recall": 0.5526,
+        "name_f1": 0.5728
+      }
+    },
+    {
+      "case_id": 349,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 350,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 351,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.8333,
+        "name_f1": 0.8537
+      }
+    },
+    {
+      "case_id": 352,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.75,
+        "name_f1": 0.7059
+      }
+    },
+    {
+      "case_id": 353,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.7143,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 354,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 355,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.7692,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 356,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 357,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 358,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 1.0,
+        "name_f1": 0.9333
+      }
+    },
+    {
+      "case_id": 359,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 360,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 361,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 362,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.6923,
+        "name_recall": 0.75,
+        "name_f1": 0.72
+      }
+    },
+    {
+      "case_id": 363,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.8462,
+        "name_f1": 0.9167
+      }
+    },
+    {
+      "case_id": 364,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 365,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 367,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 368,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 369,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 370,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5833,
+        "name_f1": 0.6222
+      }
+    },
+    {
+      "case_id": 372,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 373,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6486,
+        "name_recall": 0.7368,
+        "name_f1": 0.6899
+      }
+    },
+    {
+      "case_id": 374,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 375,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 376,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 377,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 378,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 379,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8667,
+        "name_recall": 0.8667,
+        "name_f1": 0.8667
+      }
+    },
+    {
+      "case_id": 380,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.75,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 382,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7,
+        "name_f1": 0.7368
+      }
+    },
+    {
+      "case_id": 383,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 384,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 385,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 386,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 387,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7619,
+        "name_recall": 0.7619,
+        "name_f1": 0.7619
+      }
+    },
+    {
+      "case_id": 388,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9412,
+        "name_recall": 0.9412,
+        "name_f1": 0.9412
+      }
+    },
+    {
+      "case_id": 389,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 390,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9091,
+        "name_recall": 0.9091,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 391,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.8889,
+        "name_f1": 0.8296
+      }
+    },
+    {
+      "case_id": 392,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7308,
+        "name_recall": 0.9231,
+        "name_f1": 0.8157
+      }
+    },
+    {
+      "case_id": 393,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.7778,
+        "name_f1": 0.8235
+      }
+    },
+    {
+      "case_id": 394,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6923,
+        "name_recall": 0.6429,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 395,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 396,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 397,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 398,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 399,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 400,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 401,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 402,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 403,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.5,
+        "name_f1": 0.4444
+      }
+    },
+    {
+      "case_id": 404,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 1.0,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 405,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 406,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.625,
+        "name_recall": 1.0,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 407,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.7333,
+        "name_f1": 0.7857
+      }
+    },
+    {
+      "case_id": 408,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 409,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 410,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 411,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 412,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 413,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 414,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 416,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6923,
+        "name_recall": 0.6923,
+        "name_f1": 0.6923
+      }
+    },
+    {
+      "case_id": 417,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.8333,
+        "name_f1": 0.8451
+      }
+    },
+    {
+      "case_id": 418,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.7778,
+        "name_f1": 0.8296
+      }
+    },
+    {
+      "case_id": 420,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5357,
+        "name_f1": 0.5941
+      }
+    },
+    {
+      "case_id": 421,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5294,
+        "name_recall": 0.5294,
+        "name_f1": 0.5294
+      }
+    },
+    {
+      "case_id": 422,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 423,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8889,
+        "name_f1": 0.9412
+      }
+    },
+    {
+      "case_id": 424,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4167,
+        "name_recall": 0.3571,
+        "name_f1": 0.3846
+      }
+    },
+    {
+      "case_id": 425,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 0.6154,
+        "name_f1": 0.6957
+      }
+    },
+    {
+      "case_id": 426,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6364,
+        "name_f1": 0.7089
+      }
+    },
+    {
+      "case_id": 427,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.4,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 428,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 429,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7778,
+        "name_f1": 0.875
+      }
+    },
+    {
+      "case_id": 430,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 431,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7222,
+        "name_recall": 0.7778,
+        "name_f1": 0.749
+      }
+    },
+    {
+      "case_id": 432,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 433,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5385,
+        "name_recall": 0.5,
+        "name_f1": 0.5185
+      }
+    },
+    {
+      "case_id": 434,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 435,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 436,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.4286,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 437,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6154,
+        "name_recall": 0.6429,
+        "name_f1": 0.6288
+      }
+    },
+    {
+      "case_id": 438,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 439,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 440,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 441,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 442,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.3333,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 443,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 444,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 445,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.7857,
+        "name_recall": 0.6,
+        "name_f1": 0.6804
+      }
+    },
+    {
+      "case_id": 446,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.76,
+        "name_recall": 0.8462,
+        "name_f1": 0.8008
+      }
+    },
+    {
+      "case_id": 447,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 448,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 449,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 450,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 451,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8765,
+        "name_recall": 0.8571,
+        "name_f1": 0.8667
+      }
+    },
+    {
+      "case_id": 452,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8889,
+        "name_f1": 0.9412
+      }
+    },
+    {
+      "case_id": 453,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 454,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 455,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 456,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6667,
+        "name_f1": 0.6829
+      }
+    },
+    {
+      "case_id": 457,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.9167,
+        "name_f1": 0.8953
+      }
+    },
+    {
+      "case_id": 458,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.75,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 459,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 460,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 461,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.8182,
+        "name_f1": 0.8182
+      }
+    },
+    {
+      "case_id": 462,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7222,
+        "name_recall": 0.5455,
+        "name_f1": 0.6215
+      }
+    },
+    {
+      "case_id": 463,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 464,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 465,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 466,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.7778,
+        "name_f1": 0.7179
+      }
+    },
+    {
+      "case_id": 467,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 468,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 469,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.6667,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 470,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8667,
+        "name_recall": 0.8298,
+        "name_f1": 0.8478
+      }
+    },
+    {
+      "case_id": 471,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9429,
+        "name_recall": 0.9429,
+        "name_f1": 0.9429
+      }
+    },
+    {
+      "case_id": 472,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 473,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.7143,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 474,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.7692,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 475,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6154,
+        "name_recall": 0.6154,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 476,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 477,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 478,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 479,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 480,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3846,
+        "name_recall": 0.3333,
+        "name_f1": 0.3571
+      }
+    },
+    {
+      "case_id": 481,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.3333,
+        "name_f1": 0.3333
+      }
+    },
+    {
+      "case_id": 482,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4444,
+        "name_recall": 0.7,
+        "name_f1": 0.5437
+      }
+    },
+    {
+      "case_id": 483,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 484,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 485,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6154,
+        "name_recall": 0.5714,
+        "name_f1": 0.5926
+      }
+    },
+    {
+      "case_id": 486,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7059,
+        "name_recall": 0.7059,
+        "name_f1": 0.7059
+      }
+    },
+    {
+      "case_id": 487,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 488,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 489,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 490,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 491,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.6,
+        "name_f1": 0.6522
+      }
+    },
+    {
+      "case_id": 492,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 493,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.6667,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 494,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 495,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7647,
+        "name_recall": 0.7647,
+        "name_f1": 0.7647
+      }
+    },
+    {
+      "case_id": 498,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 499,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6667,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 500,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 501,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.3333,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 502,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.6,
+        "name_f1": 0.6977
+      }
+    },
+    {
+      "case_id": 504,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 505,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.5,
+        "name_f1": 0.6087
+      }
+    },
+    {
+      "case_id": 506,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.3333,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 507,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5385,
+        "name_recall": 0.5,
+        "name_f1": 0.5185
+      }
+    },
+    {
+      "case_id": 508,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 509,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.6667,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 510,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.9,
+        "name_f1": 0.9474
+      }
+    },
+    {
+      "case_id": 511,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.2,
+        "name_f1": 0.25
+      }
+    },
+    {
+      "case_id": 512,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 513,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6765,
+        "name_recall": 0.8,
+        "name_f1": 0.7331
+      }
+    },
+    {
+      "case_id": 514,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 515,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9,
+        "name_recall": 0.6923,
+        "name_f1": 0.7826
+      }
+    },
+    {
+      "case_id": 516,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 517,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.4,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 518,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.7778,
+        "name_f1": 0.8235
+      }
+    },
+    {
+      "case_id": 519,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4286,
+        "name_recall": 1.0,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 520,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 521,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 522,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 524,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.2857,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 529,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 530,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 532,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.7143,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 533,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 534,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 535,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6,
+        "name_recall": 0.4615,
+        "name_f1": 0.5217
+      }
+    },
+    {
+      "case_id": 536,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.625,
+        "name_recall": 1.0,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 537,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 538,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 539,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 541,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8824,
+        "name_recall": 0.8824,
+        "name_f1": 0.8824
+      }
+    },
+    {
+      "case_id": 542,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7619,
+        "name_recall": 0.8148,
+        "name_f1": 0.7875
+      }
+    },
+    {
+      "case_id": 543,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 544,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4286,
+        "name_recall": 0.6,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 545,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 546,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2,
+        "name_recall": 0.2,
+        "name_f1": 0.2
+      }
+    },
+    {
+      "case_id": 550,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6471,
+        "name_recall": 0.4348,
+        "name_f1": 0.5201
+      }
+    },
+    {
+      "case_id": 551,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8462,
+        "name_recall": 0.6111,
+        "name_f1": 0.7097
+      }
+    },
+    {
+      "case_id": 553,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 554,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 555,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.2857,
+        "name_recall": 0.375,
+        "name_f1": 0.3243
+      }
+    },
+    {
+      "case_id": 556,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 557,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.5455,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 558,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 559,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 560,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5455,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 561,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.6,
+        "name_f1": 0.5769
+      }
+    },
+    {
+      "case_id": 563,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.625,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 564,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 565,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6429,
+        "name_recall": 0.7,
+        "name_f1": 0.6702
+      }
+    },
+    {
+      "case_id": 566,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7333,
+        "name_recall": 0.5,
+        "name_f1": 0.5946
+      }
+    },
+    {
+      "case_id": 567,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7778,
+        "name_recall": 0.6667,
+        "name_f1": 0.7179
+      }
+    },
+    {
+      "case_id": 569,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.5,
+        "name_f1": 0.5263
+      }
+    },
+    {
+      "case_id": 570,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 571,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 572,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 573,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 574,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 575,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 576,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 577,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 578,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.4,
+        "name_f1": 0.48
+      }
+    },
+    {
+      "case_id": 579,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 580,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5238,
+        "name_recall": 0.5789,
+        "name_f1": 0.55
+      }
+    },
+    {
+      "case_id": 581,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 582,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 583,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 584,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.6,
+        "name_f1": 0.6522
+      }
+    },
+    {
+      "case_id": 585,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 586,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 587,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 588,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 589,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 590,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 591,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8421,
+        "name_recall": 0.7692,
+        "name_f1": 0.804
+      }
+    },
+    {
+      "case_id": 592,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 1.0,
+        "name_f1": 0.96
+      }
+    },
+    {
+      "case_id": 593,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 594,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.375,
+        "name_f1": 0.3529
+      }
+    },
+    {
+      "case_id": 595,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5385,
+        "name_recall": 0.4375,
+        "name_f1": 0.4828
+      }
+    },
+    {
+      "case_id": 596,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 597,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.9412,
+        "name_f1": 0.9697
+      }
+    },
+    {
+      "case_id": 598,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 1.0,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 599,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7619,
+        "name_recall": 0.6957,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 600,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7419,
+        "name_recall": 0.7586,
+        "name_f1": 0.7502
+      }
+    },
+    {
+      "case_id": 601,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.45,
+        "name_recall": 0.36,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 602,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.25,
+        "name_recall": 0.25,
+        "name_f1": 0.25
+      }
+    },
+    {
+      "case_id": 603,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 604,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 605,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 606,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 607,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 608,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.6538,
+        "name_f1": 0.6827
+      }
+    },
+    {
+      "case_id": 609,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 610,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6964,
+        "name_recall": 0.7931,
+        "name_f1": 0.7416
+      }
+    },
+    {
+      "case_id": 611,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8667,
+        "name_recall": 0.7647,
+        "name_f1": 0.8125
+      }
+    },
+    {
+      "case_id": 612,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.6429,
+        "name_f1": 0.7258
+      }
+    },
+    {
+      "case_id": 613,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 614,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.6,
+        "name_f1": 0.5769
+      }
+    },
+    {
+      "case_id": 615,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 616,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6471,
+        "name_recall": 0.5789,
+        "name_f1": 0.6111
+      }
+    },
+    {
+      "case_id": 617,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.9412,
+        "name_recall": 0.8824,
+        "name_f1": 0.9108
+      }
+    },
+    {
+      "case_id": 618,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.7273,
+        "name_f1": 0.7134
+      }
+    },
+    {
+      "case_id": 619,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.8462,
+        "name_f1": 0.8462
+      }
+    },
+    {
+      "case_id": 620,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 621,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6364,
+        "name_f1": 0.6512
+      }
+    },
+    {
+      "case_id": 622,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 623,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 624,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8125,
+        "name_recall": 0.6667,
+        "name_f1": 0.7324
+      }
+    },
+    {
+      "case_id": 625,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.25,
+        "name_recall": 0.3333,
+        "name_f1": 0.2857
+      }
+    },
+    {
+      "case_id": 626,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 627,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5882,
+        "name_recall": 0.45,
+        "name_f1": 0.5099
+      }
+    },
+    {
+      "case_id": 628,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.4,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 629,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.791,
+        "name_recall": 0.7538,
+        "name_f1": 0.772
+      }
+    },
+    {
+      "case_id": 630,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8036,
+        "name_recall": 0.7719,
+        "name_f1": 0.7874
+      }
+    },
+    {
+      "case_id": 631,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8182,
+        "name_f1": 0.8257
+      }
+    },
+    {
+      "case_id": 632,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.5882,
+        "name_f1": 0.694
+      }
+    },
+    {
+      "case_id": 634,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.6923,
+        "name_f1": 0.7287
+      }
+    },
+    {
+      "case_id": 635,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 636,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6486,
+        "name_recall": 0.5111,
+        "name_f1": 0.5717
+      }
+    },
+    {
+      "case_id": 637,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 638,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.6923,
+        "name_f1": 0.7287
+      }
+    },
+    {
+      "case_id": 639,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8649,
+        "name_recall": 0.8378,
+        "name_f1": 0.8511
+      }
+    },
+    {
+      "case_id": 642,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8105,
+        "name_recall": 0.7597,
+        "name_f1": 0.7843
+      }
+    },
+    {
+      "case_id": 643,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 646,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 647,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 648,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6667,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 649,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 650,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.6,
+        "name_f1": 0.6522
+      }
+    },
+    {
+      "case_id": 651,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 652,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 1.0,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 653,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.8,
+        "name_f1": 0.7742
+      }
+    },
+    {
+      "case_id": 654,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 655,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 656,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 657,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 658,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 659,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 660,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6,
+        "name_f1": 0.6462
+      }
+    },
+    {
+      "case_id": 661,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 662,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.4286,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 663,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.7,
+        "name_f1": 0.6829
+      }
+    },
+    {
+      "case_id": 664,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 665,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9048,
+        "name_recall": 0.8636,
+        "name_f1": 0.8837
+      }
+    },
+    {
+      "case_id": 666,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 667,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.4,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 669,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 670,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9091,
+        "name_recall": 1.0,
+        "name_f1": 0.9524
+      }
+    },
+    {
+      "case_id": 671,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.6667,
+        "name_f1": 0.6061
+      }
+    },
+    {
+      "case_id": 672,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.5714,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 673,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7073,
+        "name_recall": 0.5957,
+        "name_f1": 0.6468
+      }
+    },
+    {
+      "case_id": 674,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 675,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 676,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.3846,
+        "name_f1": 0.4545
+      }
+    },
+    {
+      "case_id": 677,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 678,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 679,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 680,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 681,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 682,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.625,
+        "name_recall": 0.5294,
+        "name_f1": 0.5732
+      }
+    },
+    {
+      "case_id": 683,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.4286,
+        "name_f1": 0.4839
+      }
+    },
+    {
+      "case_id": 684,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9,
+        "name_recall": 1.0,
+        "name_f1": 0.9474
+      }
+    },
+    {
+      "case_id": 685,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 686,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 687,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 688,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.7619,
+        "name_f1": 0.7373
+      }
+    },
+    {
+      "case_id": 689,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 690,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.8462,
+        "name_f1": 0.8462
+      }
+    },
+    {
+      "case_id": 691,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.8095,
+        "name_f1": 0.8327
+      }
+    },
+    {
+      "case_id": 692,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.7778,
+        "name_f1": 0.7179
+      }
+    },
+    {
+      "case_id": 693,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 695,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 696,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.7857,
+        "name_f1": 0.8489
+      }
+    },
+    {
+      "case_id": 697,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6897,
+        "name_recall": 0.6452,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 698,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8125,
+        "name_recall": 0.7778,
+        "name_f1": 0.7948
+      }
+    },
+    {
+      "case_id": 699,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 700,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 701,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.9231,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 702,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8824,
+        "name_recall": 0.8824,
+        "name_f1": 0.8824
+      }
+    },
+    {
+      "case_id": 703,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.8,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 704,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 705,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.6667,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 706,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7872,
+        "name_recall": 0.7778,
+        "name_f1": 0.7825
+      }
+    },
+    {
+      "case_id": 707,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 708,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8095,
+        "name_recall": 0.8095,
+        "name_f1": 0.8095
+      }
+    },
+    {
+      "case_id": 709,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.6667,
+        "name_f1": 0.6957
+      }
+    },
+    {
+      "case_id": 710,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8095,
+        "name_recall": 0.7391,
+        "name_f1": 0.7727
+      }
+    },
+    {
+      "case_id": 711,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 712,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5455,
+        "name_recall": 0.5,
+        "name_f1": 0.5217
+      }
+    },
+    {
+      "case_id": 713,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.5556,
+        "name_f1": 0.5556
+      }
+    },
+    {
+      "case_id": 714,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 715,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 716,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7586,
+        "name_recall": 0.7097,
+        "name_f1": 0.7333
+      }
+    },
+    {
+      "case_id": 717,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.8235,
+        "name_f1": 0.785
+      }
+    },
+    {
+      "case_id": 718,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5714,
+        "name_recall": 1.0,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 719,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 720,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 721,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8667,
+        "name_recall": 0.7222,
+        "name_f1": 0.7879
+      }
+    },
+    {
+      "case_id": 722,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 723,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5556,
+        "name_f1": 0.5263
+      }
+    },
+    {
+      "case_id": 724,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 725,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5714,
+        "name_recall": 0.5333,
+        "name_f1": 0.5517
+      }
+    },
+    {
+      "case_id": 726,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.92,
+        "name_recall": 0.88,
+        "name_f1": 0.8996
+      }
+    },
+    {
+      "case_id": 727,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 728,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 729,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 730,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.9231,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 731,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 732,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5714,
+        "name_recall": 0.6667,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 733,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 734,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2,
+        "name_recall": 0.25,
+        "name_f1": 0.2222
+      }
+    },
+    {
+      "case_id": 735,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8276,
+        "name_recall": 0.8276,
+        "name_f1": 0.8276
+      }
+    },
+    {
+      "case_id": 736,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 737,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 738,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.91,
+        "name_recall": 0.8476,
+        "name_f1": 0.8777
+      }
+    },
+    {
+      "case_id": 739,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.9231,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 740,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4444,
+        "name_recall": 0.4,
+        "name_f1": 0.4211
+      }
+    },
+    {
+      "case_id": 741,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8994,
+        "name_recall": 0.8765,
+        "name_f1": 0.8878
+      }
+    },
+    {
+      "case_id": 742,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2366,
+        "name_recall": 0.1915,
+        "name_f1": 0.2117
+      }
+    },
+    {
+      "case_id": 743,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9512,
+        "name_recall": 0.9756,
+        "name_f1": 0.9633
+      }
+    },
+    {
+      "case_id": 744,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 745,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.75,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 746,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 747,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 748,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4444,
+        "name_recall": 0.75,
+        "name_f1": 0.5581
+      }
+    },
+    {
+      "case_id": 749,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.625,
+        "name_recall": 0.5556,
+        "name_f1": 0.5882
+      }
+    },
+    {
+      "case_id": 750,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 751,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7875,
+        "name_recall": 0.7529,
+        "name_f1": 0.7698
+      }
+    },
+    {
+      "case_id": 752,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8205,
+        "name_recall": 0.7,
+        "name_f1": 0.7555
+      }
+    },
+    {
+      "case_id": 753,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5909,
+        "name_f1": 0.6468
+      }
+    },
+    {
+      "case_id": 754,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.625,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 755,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 756,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.7778,
+        "name_f1": 0.7778
+      }
+    },
+    {
+      "case_id": 757,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.7941,
+        "name_f1": 0.806
+      }
+    },
+    {
+      "case_id": 758,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8281,
+        "name_recall": 0.8125,
+        "name_f1": 0.8202
+      }
+    },
+    {
+      "case_id": 759,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9,
+        "name_recall": 1.0,
+        "name_f1": 0.9474
+      }
+    },
+    {
+      "case_id": 760,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.4,
+        "name_f1": 0.4444
+      }
+    },
+    {
+      "case_id": 761,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6471,
+        "name_f1": 0.6567
+      }
+    },
+    {
+      "case_id": 762,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 763,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 764,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8889,
+        "name_f1": 0.9412
+      }
+    },
+    {
+      "case_id": 765,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 766,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 768,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 769,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7143,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 770,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 771,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.8,
+        "name_f1": 0.7742
+      }
+    },
+    {
+      "case_id": 772,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.3636,
+        "name_f1": 0.4819
+      }
+    },
+    {
+      "case_id": 773,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 774,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 775,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 776,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.6,
+        "name_f1": 0.48
+      }
+    },
+    {
+      "case_id": 777,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.6667,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 778,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 779,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 780,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5556,
+        "name_f1": 0.625
+      }
+    },
+    {
+      "case_id": 781,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.8,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 782,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.6,
+        "name_f1": 0.5769
+      }
+    },
+    {
+      "case_id": 783,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.7778,
+        "name_f1": 0.7636
+      }
+    },
+    {
+      "case_id": 784,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7093,
+        "name_recall": 0.6854,
+        "name_f1": 0.6971
+      }
+    },
+    {
+      "case_id": 786,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 787,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 788,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 789,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 790,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 791,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 793,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8333,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 794,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8235,
+        "name_recall": 0.8,
+        "name_f1": 0.8116
+      }
+    },
+    {
+      "case_id": 795,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3636,
+        "name_recall": 0.6,
+        "name_f1": 0.4528
+      }
+    },
+    {
+      "case_id": 796,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 797,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8182,
+        "name_recall": 0.7941,
+        "name_f1": 0.806
+      }
+    },
+    {
+      "case_id": 798,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7143,
+        "name_recall": 0.6,
+        "name_f1": 0.6522
+      }
+    },
+    {
+      "case_id": 799,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.6957,
+        "name_f1": 0.6809
+      }
+    },
+    {
+      "case_id": 800,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.375,
+        "name_recall": 0.6,
+        "name_f1": 0.4615
+      }
+    },
+    {
+      "case_id": 801,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 803,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.6923,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 804,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5556,
+        "name_f1": 0.625
+      }
+    },
+    {
+      "case_id": 805,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.75,
+        "name_f1": 0.7895
+      }
+    },
+    {
+      "case_id": 806,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5556,
+        "name_f1": 0.625
+      }
+    },
+    {
+      "case_id": 807,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 808,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.8,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 809,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 810,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.4,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 811,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 812,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.6667,
+        "name_f1": 0.7619
+      }
+    },
+    {
+      "case_id": 814,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.5556,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 815,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.4444,
+        "name_f1": 0.5333
+      }
+    },
+    {
+      "case_id": 816,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6364,
+        "name_recall": 0.5714,
+        "name_f1": 0.6022
+      }
+    },
+    {
+      "case_id": 817,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2222,
+        "name_recall": 0.4286,
+        "name_f1": 0.2927
+      }
+    },
+    {
+      "case_id": 819,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.9091,
+        "name_f1": 0.9524
+      }
+    },
+    {
+      "case_id": 823,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7778,
+        "name_recall": 0.8182,
+        "name_f1": 0.7975
+      }
+    },
+    {
+      "case_id": 824,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5556,
+        "name_recall": 0.5,
+        "name_f1": 0.5263
+      }
+    },
+    {
+      "case_id": 827,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.4,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 828,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.5455,
+        "name_f1": 0.6761
+      }
+    },
+    {
+      "case_id": 829,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7692,
+        "name_recall": 0.6471,
+        "name_f1": 0.7029
+      }
+    },
+    {
+      "case_id": 832,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8571,
+        "name_recall": 0.76,
+        "name_f1": 0.8057
+      }
+    },
+    {
+      "case_id": 833,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8235,
+        "name_recall": 0.64,
+        "name_f1": 0.7203
+      }
+    },
+    {
+      "case_id": 834,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 835,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.9,
+        "name_recall": 0.5556,
+        "name_f1": 0.687
+      }
+    },
+    {
+      "case_id": 836,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.625,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 837,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8529,
+        "name_recall": 0.8,
+        "name_f1": 0.8256
+      }
+    },
+    {
+      "case_id": 838,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7059,
+        "name_recall": 0.7037,
+        "name_f1": 0.7048
+      }
+    },
+    {
+      "case_id": 839,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 840,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.9,
+        "name_f1": 0.9474
+      }
+    },
+    {
+      "case_id": 841,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9167,
+        "name_recall": 0.8333,
+        "name_f1": 0.873
+      }
+    },
+    {
+      "case_id": 842,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9219,
+        "name_recall": 0.658,
+        "name_f1": 0.7679
+      }
+    },
+    {
+      "case_id": 843,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.25,
+        "name_f1": 0.2857
+      }
+    },
+    {
+      "case_id": 844,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7857,
+        "name_recall": 0.7333,
+        "name_f1": 0.7586
+      }
+    },
+    {
+      "case_id": 845,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7222,
+        "name_recall": 0.5455,
+        "name_f1": 0.6215
+      }
+    },
+    {
+      "case_id": 846,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 847,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7857,
+        "name_recall": 0.6667,
+        "name_f1": 0.7213
+      }
+    },
+    {
+      "case_id": 848,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7,
+        "name_recall": 0.5833,
+        "name_f1": 0.6364
+      }
+    },
+    {
+      "case_id": 849,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.1667,
+        "name_recall": 0.1667,
+        "name_f1": 0.1667
+      }
+    },
+    {
+      "case_id": 850,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 851,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8182,
+        "name_recall": 0.7826,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 852,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9091,
+        "name_recall": 0.8696,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 853,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6471,
+        "name_f1": 0.6725
+      }
+    },
+    {
+      "case_id": 854,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7353,
+        "name_recall": 0.7059,
+        "name_f1": 0.7203
+      }
+    },
+    {
+      "case_id": 855,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7647,
+        "name_recall": 0.7353,
+        "name_f1": 0.7497
+      }
+    },
+    {
+      "case_id": 856,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.9643,
+        "name_recall": 1.0,
+        "name_f1": 0.9818
+      }
+    },
+    {
+      "case_id": 857,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5455,
+        "name_recall": 0.5,
+        "name_f1": 0.5217
+      }
+    },
+    {
+      "case_id": 858,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 859,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.6667,
+        "name_f1": 0.7568
+      }
+    },
+    {
+      "case_id": 860,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.6667,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 861,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 862,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 863,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9091,
+        "name_recall": 0.7692,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 864,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6154,
+        "name_f1": 0.655
+      }
+    },
+    {
+      "case_id": 865,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.625,
+        "name_f1": 0.6604
+      }
+    },
+    {
+      "case_id": 866,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 867,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 868,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 869,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 870,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.625,
+        "name_f1": 0.7692
+      }
+    },
+    {
+      "case_id": 871,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 1.0,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 872,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 873,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8333,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 874,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 875,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.6667,
+        "name_f1": 0.7568
+      }
+    },
+    {
+      "case_id": 876,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5714,
+        "name_f1": 0.5333
+      }
+    },
+    {
+      "case_id": 877,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.75,
+        "name_recall": 0.8333,
+        "name_f1": 0.7895
+      }
+    },
+    {
+      "case_id": 878,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.5833,
+        "name_f1": 0.6747
+      }
+    },
+    {
+      "case_id": 879,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 880,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6528,
+        "name_recall": 0.7105,
+        "name_f1": 0.6804
+      }
+    },
+    {
+      "case_id": 881,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.5,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 882,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 883,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.88,
+        "name_recall": 0.8846,
+        "name_f1": 0.8823
+      }
+    },
+    {
+      "case_id": 884,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6429,
+        "name_recall": 0.6429,
+        "name_f1": 0.6429
+      }
+    },
+    {
+      "case_id": 885,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7222,
+        "name_f1": 0.8387
+      }
+    },
+    {
+      "case_id": 886,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5714,
+        "name_recall": 0.6154,
+        "name_f1": 0.5926
+      }
+    },
+    {
+      "case_id": 887,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 888,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9167,
+        "name_recall": 1.0,
+        "name_f1": 0.9565
+      }
+    },
+    {
+      "case_id": 889,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 890,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 891,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 892,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.6364,
+        "name_f1": 0.7
+      }
+    },
+    {
+      "case_id": 893,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 894,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6364,
+        "name_recall": 0.56,
+        "name_f1": 0.5957
+      }
+    },
+    {
+      "case_id": 895,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7273,
+        "name_recall": 0.64,
+        "name_f1": 0.6809
+      }
+    },
+    {
+      "case_id": 897,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.5833,
+        "name_f1": 0.6364
+      }
+    },
+    {
+      "case_id": 898,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.5833,
+        "name_f1": 0.6364
+      }
+    },
+    {
+      "case_id": 899,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6071,
+        "name_recall": 0.6429,
+        "name_f1": 0.6245
+      }
+    },
+    {
+      "case_id": 900,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 901,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 902,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7143,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 903,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 904,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8571,
+        "name_recall": 0.6667,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 905,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 1.0,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 906,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.3333,
+        "name_recall": 0.25,
+        "name_f1": 0.2857
+      }
+    },
+    {
+      "case_id": 907,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7045,
+        "name_recall": 0.7083,
+        "name_f1": 0.7064
+      }
+    },
+    {
+      "case_id": 908,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8333,
+        "name_f1": 0.8602
+      }
+    },
+    {
+      "case_id": 909,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6818,
+        "name_recall": 0.625,
+        "name_f1": 0.6522
+      }
+    },
+    {
+      "case_id": 1,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 2,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 3,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.5714,
+        "name_f1": 0.678
+      }
+    },
+    {
+      "case_id": 4,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.375,
+        "name_recall": 0.4286,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 5,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4286,
+        "name_recall": 0.4286,
+        "name_f1": 0.4286
+      }
+    },
+    {
+      "case_id": 6,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.3333,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 7,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.2222,
+        "name_f1": 0.2857
+      }
+    },
+    {
+      "case_id": 8,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 9,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 10,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 12,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 13,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 14,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.9,
+        "name_f1": 0.8471
+      }
+    },
+    {
+      "case_id": 15,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 17,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6364,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 18,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.4286,
+        "name_f1": 0.5
+      }
+    },
+    {
+      "case_id": 20,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 21,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 22,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7222,
+        "name_recall": 0.7222,
+        "name_f1": 0.7222
+      }
+    },
+    {
+      "case_id": 24,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8387,
+        "name_recall": 0.806,
+        "name_f1": 0.822
+      }
+    },
+    {
+      "case_id": 28,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9286,
+        "name_recall": 0.8667,
+        "name_f1": 0.8966
+      }
+    },
+    {
+      "case_id": 31,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.7143,
+        "name_f1": 0.7207
+      }
+    },
+    {
+      "case_id": 32,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.7857,
+        "name_recall": 0.7857,
+        "name_f1": 0.7857
+      }
+    },
+    {
+      "case_id": 33,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5,
+        "name_recall": 0.4286,
+        "name_f1": 0.4615
+      }
+    },
+    {
+      "case_id": 35,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5714,
+        "name_recall": 0.5333,
+        "name_f1": 0.5517
+      }
+    },
+    {
+      "case_id": 36,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.4444,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 37,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9655,
+        "name_recall": 0.931,
+        "name_f1": 0.948
+      }
+    },
+    {
+      "case_id": 38,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6522,
+        "name_recall": 0.6087,
+        "name_f1": 0.6297
+      }
+    },
+    {
+      "case_id": 42,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6364,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 45,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.8571,
+        "name_f1": 0.866
+      }
+    },
+    {
+      "case_id": 46,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7059,
+        "name_recall": 0.6,
+        "name_f1": 0.6486
+      }
+    },
+    {
+      "case_id": 47,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8182,
+        "name_recall": 0.6923,
+        "name_f1": 0.75
+      }
+    },
+    {
+      "case_id": 48,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.7273,
+        "name_f1": 0.7619
+      }
+    },
+    {
+      "case_id": 49,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.625,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 50,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.3333,
+        "name_recall": 0.2857,
+        "name_f1": 0.3077
+      }
+    },
+    {
+      "case_id": 51,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6667,
+        "name_recall": 0.5714,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 52,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 53,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.8462,
+        "name_f1": 0.8462
+      }
+    },
+    {
+      "case_id": 54,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.625,
+        "name_f1": 0.6818
+      }
+    },
+    {
+      "case_id": 55,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 56,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 0.5714,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 57,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7647,
+        "name_recall": 0.6842,
+        "name_f1": 0.7222
+      }
+    },
+    {
+      "case_id": 58,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.875,
+        "name_f1": 0.9333
+      }
+    },
+    {
+      "case_id": 59,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.8462,
+        "name_f1": 0.8462
+      }
+    },
+    {
+      "case_id": 64,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8,
+        "name_f1": 0.8421
+      }
+    },
+    {
+      "case_id": 65,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 67,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.6,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 70,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.9091,
+        "name_f1": 0.9524
+      }
+    },
+    {
+      "case_id": 72,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6087,
+        "name_f1": 0.6043
+      }
+    },
+    {
+      "case_id": 78,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 79,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 80,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7143,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 82,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7333,
+        "name_recall": 0.5238,
+        "name_f1": 0.6111
+      }
+    },
+    {
+      "case_id": 83,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 84,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7,
+        "name_recall": 0.6364,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 85,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5455,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 86,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5455,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 87,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 88,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.375,
+        "name_f1": 0.4286
+      }
+    },
+    {
+      "case_id": 90,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 94,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5152,
+        "name_recall": 0.4091,
+        "name_f1": 0.456
+      }
+    },
+    {
+      "case_id": 96,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8788,
+        "name_recall": 0.9032,
+        "name_f1": 0.8908
+      }
+    },
+    {
+      "case_id": 100,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 101,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 102,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5714,
+        "name_f1": 0.6154
+      }
+    },
+    {
+      "case_id": 104,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.3636,
+        "name_recall": 0.2963,
+        "name_f1": 0.3265
+      }
+    },
+    {
+      "case_id": 108,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.5,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 110,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.375,
+        "name_f1": 0.4286
+      }
+    },
+    {
+      "case_id": 111,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 114,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.625,
+        "name_recall": 0.5,
+        "name_f1": 0.5556
+      }
+    },
+    {
+      "case_id": 117,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7778,
+        "name_recall": 0.75,
+        "name_f1": 0.7636
+      }
+    },
+    {
+      "case_id": 123,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 126,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.3333,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 129,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 137,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 138,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 139,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 143,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9444,
+        "name_recall": 0.9444,
+        "name_f1": 0.9444
+      }
+    },
+    {
+      "case_id": 144,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.3333,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 145,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.875,
+        "name_recall": 0.8,
+        "name_f1": 0.8358
+      }
+    },
+    {
+      "case_id": 149,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.6207,
+        "name_recall": 0.6129,
+        "name_f1": 0.6168
+      }
+    },
+    {
+      "case_id": 150,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.2857,
+        "name_f1": 0.3333
+      }
+    },
+    {
+      "case_id": 156,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.5,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 157,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.4286,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 158,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.7143,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 162,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5,
+        "name_recall": 0.5714,
+        "name_f1": 0.5333
+      }
+    },
+    {
+      "case_id": 164,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.7778,
+        "name_recall": 0.5833,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 165,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 167,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8485,
+        "name_recall": 0.7838,
+        "name_f1": 0.8149
+      }
+    },
+    {
+      "case_id": 169,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.2857,
+        "name_f1": 0.3333
+      }
+    },
+    {
+      "case_id": 170,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 171,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 172,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9286,
+        "name_recall": 0.9286,
+        "name_f1": 0.9286
+      }
+    },
+    {
+      "case_id": 175,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 176,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 182,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6,
+        "name_f1": 0.6316
+      }
+    },
+    {
+      "case_id": 183,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 189,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6333,
+        "name_recall": 0.525,
+        "name_f1": 0.5741
+      }
+    },
+    {
+      "case_id": 191,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.5,
+        "name_f1": 0.5714
+      }
+    },
+    {
+      "case_id": 195,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.75,
+        "name_f1": 0.8571
+      }
+    },
+    {
+      "case_id": 201,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7368,
+        "name_recall": 0.5455,
+        "name_f1": 0.6269
+      }
+    },
+    {
+      "case_id": 202,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 1.0,
+        "name_recall": 0.8571,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 206,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.8333,
+        "name_f1": 0.7407
+      }
+    },
+    {
+      "case_id": 210,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7647,
+        "name_recall": 0.6944,
+        "name_f1": 0.7279
+      }
+    },
+    {
+      "case_id": 213,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 216,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.5455,
+        "name_recall": 0.5455,
+        "name_f1": 0.5455
+      }
+    },
+    {
+      "case_id": 222,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.8333,
+        "name_recall": 0.625,
+        "name_f1": 0.7143
+      }
+    },
+    {
+      "case_id": 223,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.8333,
+        "name_recall": 0.8333,
+        "name_f1": 0.8333
+      }
+    },
+    {
+      "case_id": 226,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8333,
+        "name_f1": 0.9091
+      }
+    },
+    {
+      "case_id": 232,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5385,
+        "name_recall": 0.5,
+        "name_f1": 0.5185
+      }
+    },
+    {
+      "case_id": 233,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8571,
+        "name_recall": 0.7059,
+        "name_f1": 0.7742
+      }
+    },
+    {
+      "case_id": 235,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6667,
+        "name_recall": 0.6667,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 236,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.5294,
+        "name_recall": 0.6,
+        "name_f1": 0.5625
+      }
+    },
+    {
+      "case_id": 238,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.75,
+        "name_recall": 0.6,
+        "name_f1": 0.6667
+      }
+    },
+    {
+      "case_id": 249,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 272,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 273,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 0.8235,
+        "name_f1": 0.9032
+      }
+    },
+    {
+      "case_id": 274,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.8,
+        "name_recall": 0.6667,
+        "name_f1": 0.7273
+      }
+    },
+    {
+      "case_id": 275,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.5,
+        "name_recall": 0.3333,
+        "name_f1": 0.4
+      }
+    },
+    {
+      "case_id": 277,
+      "metrics": {
+        "county_match": false,
+        "plea_match": false,
+        "name_precision": 0.8182,
+        "name_recall": 0.5714,
+        "name_f1": 0.6729
+      }
+    },
+    {
+      "case_id": 278,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 1.0,
+        "name_recall": 1.0,
+        "name_f1": 1.0
+      }
+    },
+    {
+      "case_id": 279,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8462,
+        "name_recall": 0.8462,
+        "name_f1": 0.8462
+      }
+    },
+    {
+      "case_id": 280,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9231,
+        "name_recall": 0.9231,
+        "name_f1": 0.9231
+      }
+    },
+    {
+      "case_id": 281,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8621,
+        "name_recall": 0.7931,
+        "name_f1": 0.8261
+      }
+    },
+    {
+      "case_id": 282,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.9697,
+        "name_recall": 0.8182,
+        "name_f1": 0.8875
+      }
+    },
+    {
+      "case_id": 296,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.6,
+        "name_recall": 0.6,
+        "name_f1": 0.6
+      }
+    },
+    {
+      "case_id": 297,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.4,
+        "name_recall": 0.3333,
+        "name_f1": 0.3636
+      }
+    },
+    {
+      "case_id": 298,
+      "metrics": {
+        "county_match": true,
+        "plea_match": false,
+        "name_precision": 0.6471,
+        "name_recall": 0.5882,
+        "name_f1": 0.6162
+      }
+    },
+    {
+      "case_id": 299,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 496,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8889,
+        "name_recall": 0.8889,
+        "name_f1": 0.8889
+      }
+    },
+    {
+      "case_id": 497,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.7273,
+        "name_recall": 0.5385,
+        "name_f1": 0.6188
+      }
+    },
+    {
+      "case_id": 525,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.2,
+        "name_recall": 0.2,
+        "name_f1": 0.2
+      }
+    },
+    {
+      "case_id": 526,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    },
+    {
+      "case_id": 527,
+      "metrics": {
+        "county_match": false,
+        "plea_match": true,
+        "name_precision": 0.7143,
+        "name_recall": 0.5455,
+        "name_f1": 0.6186
+      }
+    },
+    {
+      "case_id": 528,
+      "metrics": {
+        "county_match": true,
+        "plea_match": true,
+        "name_precision": 0.8,
+        "name_recall": 0.8,
+        "name_f1": 0.8
+      }
+    }
+  ]
+}

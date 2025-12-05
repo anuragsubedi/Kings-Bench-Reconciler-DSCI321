@@ -98,9 +98,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.5,
+      "name_precision": 0.5294,
       "name_recall": 0.5,
-      "name_f1": 0.5
+      "name_f1": 0.5143
     }
   },
   {
@@ -183,9 +183,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.4,
-      "name_recall": 0.3333,
-      "name_f1": 0.3636
+      "name_precision": 0.5,
+      "name_recall": 0.5,
+      "name_f1": 0.5
     }
   },
   {
@@ -577,9 +577,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.803,
-      "name_recall": 0.8209,
-      "name_f1": 0.8119
+      "name_precision": 0.8182,
+      "name_recall": 0.8507,
+      "name_f1": 0.8341
     }
   },
   {
@@ -666,9 +666,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.6667,
       "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_f1": 0.7407
     }
   },
   {
@@ -753,9 +753,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.3333,
-      "name_recall": 0.3333,
-      "name_f1": 0.3333
+      "name_precision": 0.3636,
+      "name_recall": 0.6667,
+      "name_f1": 0.4706
     }
   },
   {
@@ -1239,9 +1239,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
-      "name_recall": 0.5,
-      "name_f1": 0.5455
+      "name_precision": 0.7,
+      "name_recall": 0.6667,
+      "name_f1": 0.6829
     }
   },
   {
@@ -1414,9 +1414,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.9,
+      "name_precision": 0.75,
       "name_recall": 0.9,
-      "name_f1": 0.9
+      "name_f1": 0.8182
     }
   },
   {
@@ -1513,9 +1513,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.125,
-      "name_recall": 0.1429,
-      "name_f1": 0.1333
+      "name_precision": 0.25,
+      "name_recall": 0.4286,
+      "name_f1": 0.3158
     }
   },
   {
@@ -1640,9 +1640,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.5385,
+      "name_precision": 0.52,
       "name_recall": 0.5714,
-      "name_f1": 0.5545
+      "name_f1": 0.5445
     }
   },
   {
@@ -1881,9 +1881,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
-      "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_precision": 0.65,
+      "name_recall": 0.8,
+      "name_f1": 0.7172
     }
   },
   {
@@ -2240,9 +2240,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.7778,
+      "name_precision": 0.6364,
       "name_recall": 0.7778,
-      "name_f1": 0.7778
+      "name_f1": 0.7
     }
   },
   {
@@ -2443,9 +2443,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.9,
+      "name_precision": 0.85,
       "name_recall": 0.9,
-      "name_f1": 0.9
+      "name_f1": 0.8743
     }
   },
   {
@@ -2585,9 +2585,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.4,
-      "name_recall": 0.4286,
-      "name_f1": 0.4138
+      "name_precision": 0.5,
+      "name_recall": 0.5714,
+      "name_f1": 0.5333
     }
   },
   {
@@ -3266,9 +3266,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8,
+      "name_precision": 0.75,
       "name_recall": 0.8,
-      "name_f1": 0.8
+      "name_f1": 0.7742
     }
   },
   {
@@ -3359,9 +3359,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
-      "name_recall": 0.5,
-      "name_f1": 0.625
+      "name_precision": 0.9167,
+      "name_recall": 0.7,
+      "name_f1": 0.7938
     }
   },
   {
@@ -3466,9 +3466,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8,
+      "name_precision": 0.7778,
       "name_recall": 0.8,
-      "name_f1": 0.8
+      "name_f1": 0.7887
     }
   },
   {
@@ -3570,9 +3570,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8,
+      "name_precision": 0.8235,
       "name_recall": 0.8,
-      "name_f1": 0.8
+      "name_f1": 0.8116
     }
   },
   {
@@ -3892,9 +3892,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8462,
+      "name_precision": 0.8333,
       "name_recall": 0.6429,
-      "name_f1": 0.7306
+      "name_f1": 0.7258
     }
   },
   {
@@ -4151,9 +4151,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6667,
+      "name_precision": 0.6429,
       "name_recall": 0.5714,
-      "name_f1": 0.6154
+      "name_f1": 0.605
     }
   },
   {
@@ -4401,9 +4401,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.5,
       "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_f1": 0.5455
     }
   },
   {
@@ -4591,9 +4591,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.5385,
+      "name_precision": 0.5,
       "name_recall": 0.6364,
-      "name_f1": 0.5833
+      "name_f1": 0.56
     }
   },
   {
@@ -4688,9 +4688,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6667,
+      "name_precision": 0.4667,
       "name_recall": 0.5714,
-      "name_f1": 0.6154
+      "name_f1": 0.5138
     }
   },
   {
@@ -4942,9 +4942,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8,
+      "name_precision": 0.7273,
       "name_recall": 0.6667,
-      "name_f1": 0.7273
+      "name_f1": 0.6957
     }
   },
   {
@@ -5214,9 +5214,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.9444,
+      "name_precision": 0.8718,
       "name_recall": 0.9444,
-      "name_f1": 0.9444
+      "name_f1": 0.9067
     }
   },
   {
@@ -5963,8 +5963,8 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6667,
-      "name_recall": 0.5,
+      "name_precision": 0.5,
+      "name_recall": 0.6667,
       "name_f1": 0.5714
     }
   },
@@ -6768,9 +6768,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.2353,
-      "name_recall": 0.2353,
-      "name_f1": 0.2353
+      "name_precision": 0.2812,
+      "name_recall": 0.4118,
+      "name_f1": 0.3342
     }
   },
   {
@@ -7122,8 +7122,8 @@
       "county_match": true,
       "plea_match": true,
       "name_precision": 0.8571,
-      "name_recall": 0.625,
-      "name_f1": 0.7229
+      "name_recall": 0.6875,
+      "name_f1": 0.763
     }
   },
   {
@@ -7312,9 +7312,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.5652,
       "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_f1": 0.6736
     }
   },
   {
@@ -7518,9 +7518,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.3333,
-      "name_recall": 0.2222,
-      "name_f1": 0.2667
+      "name_precision": 0.5,
+      "name_recall": 0.4444,
+      "name_f1": 0.4706
     }
   },
   {
@@ -7724,9 +7724,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.9,
       "name_recall": 0.7143,
-      "name_f1": 0.8333
+      "name_f1": 0.7965
     }
   },
   {
@@ -8069,9 +8069,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6667,
+      "name_precision": 0.5833,
       "name_recall": 0.5,
-      "name_f1": 0.5714
+      "name_f1": 0.5385
     }
   },
   {
@@ -8282,9 +8282,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.625,
-      "name_recall": 0.5714,
-      "name_f1": 0.597
+      "name_precision": 0.6875,
+      "name_recall": 0.7143,
+      "name_f1": 0.7006
     }
   },
   {
@@ -8934,9 +8934,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7222,
+      "name_precision": 0.6667,
       "name_recall": 0.6667,
-      "name_f1": 0.6933
+      "name_f1": 0.6667
     }
   },
   {
@@ -9177,9 +9177,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.5333,
       "name_recall": 0.8571,
-      "name_f1": 0.9231
+      "name_f1": 0.6575
     }
   },
   {
@@ -9637,9 +9637,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.6667,
       "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_f1": 0.7407
     }
   },
   {
@@ -9726,9 +9726,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.5833,
       "name_recall": 1.0,
-      "name_f1": 0.9091
+      "name_f1": 0.7368
     }
   },
   {
@@ -9981,9 +9981,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.7273,
       "name_recall": 0.8571,
-      "name_f1": 0.9231
+      "name_f1": 0.7869
     }
   },
   {
@@ -10172,9 +10172,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.875,
+      "name_precision": 0.7143,
       "name_recall": 0.8571,
-      "name_f1": 0.866
+      "name_f1": 0.7792
     }
   },
   {
@@ -10724,9 +10724,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.9,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.9474
     }
   },
   {
@@ -11419,9 +11419,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.9145,
-      "name_recall": 0.9091,
-      "name_f1": 0.9118
+      "name_precision": 0.8783,
+      "name_recall": 0.9174,
+      "name_f1": 0.8974
     }
   },
   {
@@ -12172,9 +12172,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8696,
-      "name_recall": 0.8417,
-      "name_f1": 0.8554
+      "name_precision": 0.8583,
+      "name_recall": 0.9281,
+      "name_f1": 0.8918
     }
   },
   {
@@ -12300,9 +12300,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.9231,
+      "name_precision": 0.8846,
       "name_recall": 0.9231,
-      "name_f1": 0.9231
+      "name_f1": 0.9034
     }
   },
   {
@@ -12381,9 +12381,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.875,
       "name_recall": 0.6667,
-      "name_f1": 0.8
+      "name_f1": 0.7568
     }
   },
   {
@@ -12696,9 +12696,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.96,
       "name_recall": 0.9231,
-      "name_f1": 0.96
+      "name_f1": 0.9412
     }
   },
   {
@@ -13220,9 +13220,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8667,
+      "name_precision": 0.7667,
       "name_recall": 0.8478,
-      "name_f1": 0.8571
+      "name_f1": 0.8052
     }
   },
   {
@@ -14737,9 +14737,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.5,
       "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_f1": 0.5455
     }
   },
   {
@@ -15088,9 +15088,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.2,
-      "name_recall": 0.1667,
-      "name_f1": 0.1818
+      "name_precision": 0.3,
+      "name_recall": 0.3333,
+      "name_f1": 0.3158
     }
   },
   {
@@ -15275,9 +15275,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.6,
+      "name_precision": 0.625,
       "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_f1": 0.6122
     }
   },
   {
@@ -17400,9 +17400,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.875,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.9333
     }
   },
   {
@@ -18282,9 +18282,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.65,
-      "name_recall": 0.6842,
-      "name_f1": 0.6667
+      "name_precision": 0.6486,
+      "name_recall": 0.7368,
+      "name_f1": 0.6899
     }
   },
   {
@@ -19411,9 +19411,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6667,
-      "name_recall": 0.6667,
-      "name_f1": 0.6667
+      "name_precision": 0.7778,
+      "name_recall": 0.8889,
+      "name_f1": 0.8296
     }
   },
   {
@@ -19539,9 +19539,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6923,
-      "name_recall": 0.6923,
-      "name_f1": 0.6923
+      "name_precision": 0.7308,
+      "name_recall": 0.9231,
+      "name_f1": 0.8157
     }
   },
   {
@@ -19755,9 +19755,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
-      "name_recall": 0.5,
-      "name_f1": 0.5455
+      "name_precision": 0.6667,
+      "name_recall": 0.6667,
+      "name_f1": 0.6667
     }
   },
   {
@@ -20271,9 +20271,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.8,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.8889
     }
   },
   {
@@ -21961,9 +21961,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7778,
+      "name_precision": 0.7222,
       "name_recall": 0.7778,
-      "name_f1": 0.7778
+      "name_f1": 0.749
     }
   },
   {
@@ -22870,9 +22870,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": false,
-      "name_precision": 0.8571,
+      "name_precision": 0.7857,
       "name_recall": 0.6,
-      "name_f1": 0.7059
+      "name_f1": 0.6804
     }
   },
   {
@@ -22996,9 +22996,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8462,
+      "name_precision": 0.76,
       "name_recall": 0.8462,
-      "name_f1": 0.8462
+      "name_f1": 0.8008
     }
   },
   {
@@ -23770,9 +23770,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8,
+      "name_precision": 0.7,
       "name_recall": 0.6667,
-      "name_f1": 0.7273
+      "name_f1": 0.6829
     }
   },
   {
@@ -23891,9 +23891,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
-      "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_precision": 0.875,
+      "name_recall": 0.9167,
+      "name_f1": 0.8953
     }
   },
   {
@@ -25358,9 +25358,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.75,
+      "name_precision": 0.5,
       "name_recall": 0.5,
-      "name_f1": 0.6
+      "name_f1": 0.5
     }
   },
   {
@@ -25514,9 +25514,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.4,
+      "name_precision": 0.3333,
       "name_recall": 0.3333,
-      "name_f1": 0.3636
+      "name_f1": 0.3333
     }
   },
   {
@@ -25622,9 +25622,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
-      "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_precision": 0.4444,
+      "name_recall": 0.7,
+      "name_f1": 0.5437
     }
   },
   {
@@ -26172,9 +26172,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.7143,
       "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_f1": 0.6522
     }
   },
   {
@@ -26753,9 +26753,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.8333,
       "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_f1": 0.6977
     }
   },
   {
@@ -27425,9 +27425,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.7059,
-      "name_recall": 0.7333,
-      "name_f1": 0.7193
+      "name_precision": 0.6765,
+      "name_recall": 0.8,
+      "name_f1": 0.7331
     }
   },
   {
@@ -29140,9 +29140,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8442,
-      "name_recall": 0.7654,
-      "name_f1": 0.8029
+      "name_precision": 0.7619,
+      "name_recall": 0.8148,
+      "name_f1": 0.7875
     }
   },
   {
@@ -29721,8 +29721,8 @@
       "county_match": true,
       "plea_match": false,
       "name_precision": 0.2857,
-      "name_recall": 0.25,
-      "name_f1": 0.2667
+      "name_recall": 0.375,
+      "name_f1": 0.3243
     }
   },
   {
@@ -30097,9 +30097,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.5556,
       "name_recall": 0.6,
-      "name_f1": 0.6
+      "name_f1": 0.5769
     }
   },
   {
@@ -30443,9 +30443,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8,
+      "name_precision": 0.7778,
       "name_recall": 0.6667,
-      "name_f1": 0.7273
+      "name_f1": 0.7179
     }
   },
   {
@@ -31855,9 +31855,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8,
-      "name_recall": 0.6923,
-      "name_f1": 0.7423
+      "name_precision": 0.8421,
+      "name_recall": 0.7692,
+      "name_f1": 0.804
     }
   },
   {
@@ -32341,8 +32341,8 @@
       "county_match": false,
       "plea_match": false,
       "name_precision": 0.8,
-      "name_recall": 0.8,
-      "name_f1": 0.8
+      "name_recall": 1.0,
+      "name_f1": 0.8889
     }
   },
   {
@@ -33313,9 +33313,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7778,
-      "name_recall": 0.7241,
-      "name_f1": 0.75
+      "name_precision": 0.6964,
+      "name_recall": 0.7931,
+      "name_f1": 0.7416
     }
   },
   {
@@ -36528,9 +36528,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.7143,
       "name_recall": 0.6,
-      "name_f1": 0.75
+      "name_f1": 0.6522
     }
   },
   {
@@ -36669,8 +36669,8 @@
       "county_match": true,
       "plea_match": true,
       "name_precision": 0.8333,
-      "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_recall": 1.0,
+      "name_f1": 0.9091
     }
   },
   {
@@ -36749,8 +36749,8 @@
       "county_match": true,
       "plea_match": true,
       "name_precision": 0.75,
-      "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_recall": 0.8,
+      "name_f1": 0.7742
     }
   },
   {
@@ -37242,9 +37242,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8,
+      "name_precision": 0.7,
       "name_recall": 0.6,
-      "name_f1": 0.6857
+      "name_f1": 0.6462
     }
   },
   {
@@ -37803,9 +37803,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.9091,
       "name_recall": 1.0,
-      "name_f1": 0.9091
+      "name_f1": 0.9524
     }
   },
   {
@@ -37909,9 +37909,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.5556,
       "name_recall": 0.6667,
-      "name_f1": 0.7059
+      "name_f1": 0.6061
     }
   },
   {
@@ -38713,9 +38713,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.4,
-      "name_recall": 0.2857,
-      "name_f1": 0.3333
+      "name_precision": 0.5556,
+      "name_recall": 0.4286,
+      "name_f1": 0.4839
     }
   },
   {
@@ -38797,9 +38797,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.9,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.9474
     }
   },
   {
@@ -39179,9 +39179,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7619,
+      "name_precision": 0.7143,
       "name_recall": 0.7619,
-      "name_f1": 0.7619
+      "name_f1": 0.7373
     }
   },
   {
@@ -39286,9 +39286,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.4444,
-      "name_recall": 0.4,
-      "name_f1": 0.4211
+      "name_precision": 0.5,
+      "name_recall": 0.5,
+      "name_f1": 0.5
     }
   },
   {
@@ -39907,9 +39907,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6857,
-      "name_recall": 0.5161,
-      "name_f1": 0.589
+      "name_precision": 0.6897,
+      "name_recall": 0.6452,
+      "name_f1": 0.6667
     }
   },
   {
@@ -40009,9 +40009,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.875,
+      "name_precision": 0.8125,
       "name_recall": 0.7778,
-      "name_f1": 0.8235
+      "name_f1": 0.7948
     }
   },
   {
@@ -41465,9 +41465,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7778,
-      "name_recall": 0.7647,
-      "name_f1": 0.7712
+      "name_precision": 0.75,
+      "name_recall": 0.8235,
+      "name_f1": 0.785
     }
   },
   {
@@ -41541,9 +41541,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.5,
-      "name_recall": 0.6667,
-      "name_f1": 0.5714
+      "name_precision": 0.5714,
+      "name_recall": 1.0,
+      "name_f1": 0.7273
     }
   },
   {
@@ -42546,9 +42546,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.5,
+      "name_precision": 0.5714,
       "name_recall": 0.6667,
-      "name_f1": 0.5714
+      "name_f1": 0.6154
     }
   },
   {
@@ -44366,9 +44366,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.4444,
       "name_recall": 0.75,
-      "name_f1": 0.75
+      "name_f1": 0.5581
     }
   },
   {
@@ -45064,9 +45064,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.7619,
+      "name_precision": 0.7143,
       "name_recall": 0.5909,
-      "name_f1": 0.6656
+      "name_f1": 0.6468
     }
   },
   {
@@ -45758,9 +45758,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8154,
-      "name_recall": 0.7812,
-      "name_f1": 0.798
+      "name_precision": 0.8281,
+      "name_recall": 0.8125,
+      "name_f1": 0.8202
     }
   },
   {
@@ -45842,9 +45842,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8,
-      "name_recall": 0.8,
-      "name_f1": 0.8
+      "name_precision": 0.9,
+      "name_recall": 1.0,
+      "name_f1": 0.9474
     }
   },
   {
@@ -46478,9 +46478,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.75,
       "name_recall": 0.8,
-      "name_f1": 0.8889
+      "name_f1": 0.7742
     }
   },
   {
@@ -46777,9 +46777,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.4,
       "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_f1": 0.48
     }
   },
   {
@@ -47132,9 +47132,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.5556,
       "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_f1": 0.5769
     }
   },
   {
@@ -47234,9 +47234,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6667,
-      "name_recall": 0.6667,
-      "name_f1": 0.6667
+      "name_precision": 0.75,
+      "name_recall": 0.7778,
+      "name_f1": 0.7636
     }
   },
   {
@@ -47874,8 +47874,8 @@
       "county_match": false,
       "plea_match": true,
       "name_precision": 0.6667,
-      "name_recall": 0.6667,
-      "name_f1": 0.6667
+      "name_recall": 0.8333,
+      "name_f1": 0.7407
     }
   },
   {
@@ -47978,9 +47978,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.7778,
-      "name_recall": 0.7,
-      "name_f1": 0.7368
+      "name_precision": 0.8235,
+      "name_recall": 0.8,
+      "name_f1": 0.8116
     }
   },
   {
@@ -48064,9 +48064,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.75,
+      "name_precision": 0.3636,
       "name_recall": 0.6,
-      "name_f1": 0.6667
+      "name_f1": 0.4528
     }
   },
   {
@@ -48479,9 +48479,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.4286,
+      "name_precision": 0.375,
       "name_recall": 0.6,
-      "name_f1": 0.5
+      "name_f1": 0.4615
     }
   },
   {
@@ -48736,9 +48736,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6667,
-      "name_recall": 0.5,
-      "name_f1": 0.5714
+      "name_precision": 0.8333,
+      "name_recall": 0.75,
+      "name_f1": 0.7895
     }
   },
   {
@@ -49380,9 +49380,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.6667,
+      "name_precision": 0.6364,
       "name_recall": 0.5714,
-      "name_f1": 0.6154
+      "name_f1": 0.6022
     }
   },
   {
@@ -49483,9 +49483,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.25,
-      "name_recall": 0.2857,
-      "name_f1": 0.2667
+      "name_precision": 0.2222,
+      "name_recall": 0.4286,
+      "name_f1": 0.2927
     }
   },
   {
@@ -49699,9 +49699,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.7778,
       "name_recall": 0.8182,
-      "name_f1": 0.9
+      "name_f1": 0.7975
     }
   },
   {
@@ -50285,9 +50285,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.8,
-      "name_recall": 0.4444,
-      "name_f1": 0.5714
+      "name_precision": 0.9,
+      "name_recall": 0.5556,
+      "name_f1": 0.687
     }
   },
   {
@@ -50620,9 +50620,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.9286,
-      "name_recall": 0.6667,
-      "name_f1": 0.7761
+      "name_precision": 0.7059,
+      "name_recall": 0.7037,
+      "name_f1": 0.7048
     }
   },
   {
@@ -50703,9 +50703,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.6,
+      "name_precision": 0.6667,
       "name_recall": 0.5,
-      "name_f1": 0.5455
+      "name_f1": 0.5714
     }
   },
   {
@@ -50856,9 +50856,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.9167,
       "name_recall": 0.8333,
-      "name_f1": 0.9091
+      "name_f1": 0.873
     }
   },
   {
@@ -52514,9 +52514,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.9643,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.9818
     }
   },
   {
@@ -52601,9 +52601,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6,
-      "name_recall": 0.3333,
-      "name_f1": 0.4286
+      "name_precision": 0.5455,
+      "name_recall": 0.5,
+      "name_f1": 0.5217
     }
   },
   {
@@ -53467,9 +53467,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": false,
-      "name_precision": 1.0,
+      "name_precision": 0.75,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.8571
     }
   },
   {
@@ -53611,9 +53611,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.8333,
+      "name_precision": 0.6667,
       "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_f1": 0.7407
     }
   },
   {
@@ -53812,9 +53812,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.5,
       "name_recall": 0.5714,
-      "name_f1": 0.5854
+      "name_f1": 0.5333
     }
   },
   {
@@ -53901,9 +53901,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": false,
-      "name_precision": 0.8333,
+      "name_precision": 0.75,
       "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_f1": 0.7895
     }
   },
   {
@@ -54278,9 +54278,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6667,
-      "name_recall": 0.6842,
-      "name_f1": 0.6753
+      "name_precision": 0.6528,
+      "name_recall": 0.7105,
+      "name_f1": 0.6804
     }
   },
   {
@@ -54374,9 +54374,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6,
+      "name_precision": 0.3333,
       "name_recall": 0.5,
-      "name_f1": 0.5455
+      "name_f1": 0.4
     }
   },
   {
@@ -54680,9 +54680,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.92,
+      "name_precision": 0.88,
       "name_recall": 0.8846,
-      "name_f1": 0.902
+      "name_f1": 0.8823
     }
   },
   {
@@ -55047,9 +55047,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 1.0,
+      "name_precision": 0.9167,
       "name_recall": 1.0,
-      "name_f1": 1.0
+      "name_f1": 0.9565
     }
   },
   {
@@ -55785,9 +55785,9 @@
     "accuracy_metrics_v1": {
       "county_match": true,
       "plea_match": true,
-      "name_precision": 0.6429,
+      "name_precision": 0.6071,
       "name_recall": 0.6429,
-      "name_f1": 0.6429
+      "name_f1": 0.6245
     }
   },
   {
@@ -56166,8 +56166,8 @@
       "county_match": true,
       "plea_match": true,
       "name_precision": 0.8333,
-      "name_recall": 0.8333,
-      "name_f1": 0.8333
+      "name_recall": 1.0,
+      "name_f1": 0.9091
     }
   },
   {
@@ -56401,9 +56401,9 @@
     "accuracy_metrics_v1": {
       "county_match": false,
       "plea_match": true,
-      "name_precision": 0.6818,
-      "name_recall": 0.6667,
-      "name_f1": 0.6742
+      "name_precision": 0.7045,
+      "name_recall": 0.7083,
+      "name_f1": 0.7064
     }
   },
   {

@@ -4,6 +4,7 @@ import pandas as pd
 from rapidfuzz import fuzz
 from scipy.optimize import linear_sum_assignment
 from collections import defaultdict
+from parse_accuracy_by_case import calculate_final_accuracy
 
 # ============================================================
 # CONFIGURATION - Central place for all thresholds
@@ -422,3 +423,7 @@ print("Split cases report saved to datasets/split_cases_report.json")
 with open("datasets/master_reconciliation.json", "w", encoding="utf-8") as f:
     json.dump(master_json, f, indent=2, ensure_ascii=False)
 print("Master reconciliation JSON saved to datasets/master_reconciliation.json")
+
+# 5. Generate Aggregated Accuracy Report
+print("\nGenerating Final Accuracy Report...")
+calculate_final_accuracy(input_path="datasets/master_reconciliation.json", output_path="datasets/FINAL_ACCURACY.json")

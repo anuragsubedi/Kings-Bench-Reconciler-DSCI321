@@ -15,6 +15,7 @@ capstone-project-ansc25/
 │   ├── KB_Table_Parsed.json        # Parsed Human Ground Truth
 │   ├── standardized_ai_data.json   # Processed AI data (flat structure)
 │   ├── master_reconciliation.json  # Final reconciled output (Human <-> AI pairs)
+│   ├── FINAL_ACCURACY.json         # Aggregated and case-by-case accuracy metrics
 │   └── network_stats.json          # Graph analysis data
 ├── webapp/
 │   ├── app.py                      # Flask server backend
@@ -22,10 +23,12 @@ capstone-project-ansc25/
 ├── parse_ai_json_file.py           # Script: Preprocesses AI JSON
 ├── parse_kb_html_file.py           # Script: Scrapes/Parses Human HTML
 ├── reconciliation.py               # Core Algorithm: Similarity & Bipartite Matching
+├── parse_accuracy_by_case.py       # Script: Generates final accuracy report
 ├── network_analysis.py             # Script: Generates social network graph & stats
 ├── versatile_digraph.py            # Helper class for graph visualization
 └── requirements.txt                # Python dependencies
 ```
+> ### **Note**: The final results (along with the accuracy metrics) are present in 
 
 ## 🚀 Setup & Running Instructions
 
